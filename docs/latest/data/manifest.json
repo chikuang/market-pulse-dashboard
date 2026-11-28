@@ -1,6 +1,6 @@
 {
   "provider": "Yahoo Finance chart endpoint (unofficial)",
-  "fetched_at_utc": "2026-11-27T15:11:39.386371+00:00",
+  "fetched_at_utc": "2026-11-28T14:16:52.925646+00:00",
   "requested_as_of": null,
   "price_basis": "Unadjusted price indices; excludes dividends and FX conversion",
   "markets": {
@@ -13,12 +13,12 @@
       "close": "16:00",
       "color": "#53d3ad",
       "file": "CA.csv",
-      "sha256": "7bd14efc297779e0c4954d559346d22736f9dc9a32c878163aa5c00ad320fd39",
-      "rows": 2737,
+      "sha256": "0490a7408caed1bf4635722d1ba6012b9bcc8798255b68778f766b2b62b63a65",
+      "rows": 2738,
       "first_date": "2016-01-04",
-      "last_date": "2026-11-26",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1795792299&interval=1d&events=history",
-      "cutoff_utc": "2026-11-27T15:11:39.386371+00:00",
+      "last_date": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1795875412&interval=1d&events=history",
+      "cutoff_utc": "2026-11-28T14:16:52.925646+00:00",
       "missing_ohlc_rows_dropped": 0
     },
     "US": {
@@ -30,12 +30,12 @@
       "close": "16:00",
       "color": "#82aaff",
       "file": "US.csv",
-      "sha256": "6452469f54e09202a840e2e86499b84b2b7ecb994c06e4850809a2627cf77c86",
-      "rows": 2741,
+      "sha256": "920ad7b4a52e65ae7d4cb32d157766f0a1eb8dd96ec25fe5a5ce1ee832fecabf",
+      "rows": 2742,
       "first_date": "2016-01-04",
-      "last_date": "2026-11-25",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1795792299&interval=1d&events=history",
-      "cutoff_utc": "2026-11-27T15:11:39.386371+00:00",
+      "last_date": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1795875412&interval=1d&events=history",
+      "cutoff_utc": "2026-11-28T14:16:52.925646+00:00",
       "missing_ohlc_rows_dropped": 0
     },
     "TW": {
@@ -47,12 +47,12 @@
       "close": "13:30",
       "color": "#ffb66e",
       "file": "TW.csv",
-      "sha256": "cbdabeaa604522a5e27d8e8a225fc5bbe812110ca2c497a0bae6a0135f3da28b",
-      "rows": 2646,
+      "sha256": "01e846dfe6df6c01e11e403451d9604a88b7a1751b5caff948e81a923701f158",
+      "rows": 2647,
       "first_date": "2016-01-04",
-      "last_date": "2026-11-26",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1795792299&interval=1d&events=history",
-      "cutoff_utc": "2026-11-27T15:11:39.386371+00:00",
+      "last_date": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1795875412&interval=1d&events=history",
+      "cutoff_utc": "2026-11-28T14:16:52.925646+00:00",
       "missing_ohlc_rows_dropped": 8
     },
     "NASDAQ": {
@@ -64,12 +64,12 @@
       "close": "16:00",
       "color": "#bd9bff",
       "file": "NASDAQ.csv",
-      "sha256": "524cd0229c74851d349333e0d9768833e140e2fa5ed2c83fb555a057fec5fc16",
-      "rows": 2741,
+      "sha256": "ad428937be51ebec69fce0ea5a7216b21f23498c83ccdcc6390ce6e946a12700",
+      "rows": 2742,
       "first_date": "2016-01-04",
-      "last_date": "2026-11-25",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1795792299&interval=1d&events=history",
-      "cutoff_utc": "2026-11-27T15:11:39.386371+00:00",
+      "last_date": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1795875412&interval=1d&events=history",
+      "cutoff_utc": "2026-11-28T14:16:52.925646+00:00",
       "missing_ohlc_rows_dropped": 0
     }
   },
@@ -95,53 +95,53 @@
       },
       "rates": {
         "source_urls": [
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01&coed=2026-11-26",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01&coed=2026-11-26",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2016-01-01&coed=2026-11-26",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2016-01-01&coed=2026-11-26",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01&coed=2026-11-26",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30&cosd=2016-01-01&coed=2026-11-26"
+          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01&coed=2026-11-27",
+          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01&coed=2026-11-27",
+          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2016-01-01&coed=2026-11-27",
+          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2016-01-01&coed=2026-11-27",
+          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01&coed=2026-11-27",
+          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30&cosd=2016-01-01&coed=2026-11-27"
         ],
         "seed_commit": "def6a4d5a9a75e1a123476750a80b9aa5c8576da",
         "overlap_revisions": 0,
         "seed_only_values": 0,
         "units": "percent per year; differences in percentage points",
         "file": "macro-rates.csv",
-        "sha256": "6e7fe8ee99db7da2be79a48f817f353bf0208fdd148ec35722591cf13e18c2a0",
-        "rows": 2843,
+        "sha256": "87e582566acfea80137bb35bff9c35936dd4f4c3451d98725b4b5f5507426459",
+        "rows": 2845,
         "first_date": "2016-01-04",
-        "last_date": "2026-11-24"
+        "last_date": "2026-11-25"
       },
       "vix": {
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "units": "VIX index points (30-day implied volatility, annualized %)",
         "file": "macro-vix.csv",
-        "sha256": "2499050770953599bc671db390dc4a283d2c80a7b88f71f8ab134cc2ceb9f1e3",
-        "rows": 2775,
+        "sha256": "1e15dfccbb3be615598f218f92cb0d97b41e86266539699d7206d0f4b2dd7d9f",
+        "rows": 2776,
         "first_date": "2016-01-04",
-        "last_date": "2026-11-26"
+        "last_date": "2026-11-27"
       },
       "usdcad": {
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1795737600&interval=1d",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1795824000&interval=1d",
         "symbol": "CAD=X",
         "missing_close_rows_dropped": 8,
         "units": "CAD per 1 USD; positive return = USD appreciation",
         "file": "macro-usdcad.csv",
-        "sha256": "e8e42c58ec84d98cd9c4381e08dc9163c3582cdc9aeb4b0e3eed06fb87bb1111",
-        "rows": 2837,
+        "sha256": "39b895750c4cb123196785627e440da502d78823c4164de2ae101b0a4ab58294",
+        "rows": 2838,
         "first_date": "2016-01-01",
-        "last_date": "2026-11-26"
+        "last_date": "2026-11-27"
       },
       "usdtwd": {
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1795737600&interval=1d",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1795824000&interval=1d",
         "symbol": "TWD=X",
         "missing_close_rows_dropped": 8,
         "units": "TWD per 1 USD; positive return = USD appreciation",
         "file": "macro-usdtwd.csv",
-        "sha256": "01929b813c24bc185cbbefee8beabe6724d3e86da638df55a9db2a5fb9347c98",
-        "rows": 2837,
+        "sha256": "beb29dfefa1d7007c924d121c7363272e20d55b1717cf1f7107ddfa17934fed8",
+        "rows": 2838,
         "first_date": "2016-01-01",
-        "last_date": "2026-11-26"
+        "last_date": "2026-11-27"
       }
     }
   }
