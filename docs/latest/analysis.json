@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-12T20:49:18.642288+00:00",
+  "generated_at_utc": "2026-12-13T19:59:36.257669+00:00",
   "manifest": {
     "provider": "Yahoo Finance chart endpoint (unofficial)",
-    "fetched_at_utc": "2026-12-12T20:49:08.110535+00:00",
+    "fetched_at_utc": "2026-12-13T19:59:23.284712+00:00",
     "requested_as_of": null,
     "price_basis": "Unadjusted price indices; excludes dividends and FX conversion",
     "markets": {
@@ -19,8 +19,8 @@
         "rows": 2748,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797108548&interval=1d&events=history",
-        "cutoff_utc": "2026-12-12T20:49:08.110535+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797191963&interval=1d&events=history",
+        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
         "missing_ohlc_rows_dropped": 0
       },
       "US": {
@@ -36,8 +36,8 @@
         "rows": 2752,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797108548&interval=1d&events=history",
-        "cutoff_utc": "2026-12-12T20:49:08.110535+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797191963&interval=1d&events=history",
+        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
         "missing_ohlc_rows_dropped": 0
       },
       "TW": {
@@ -53,8 +53,8 @@
         "rows": 2657,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797108548&interval=1d&events=history",
-        "cutoff_utc": "2026-12-12T20:49:08.110535+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797191963&interval=1d&events=history",
+        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
         "missing_ohlc_rows_dropped": 8
       },
       "NASDAQ": {
@@ -70,8 +70,8 @@
         "rows": 2752,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797108548&interval=1d&events=history",
-        "cutoff_utc": "2026-12-12T20:49:08.110535+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797191963&interval=1d&events=history",
+        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
         "missing_ohlc_rows_dropped": 0
       }
     },
@@ -97,12 +97,12 @@
         },
         "rates": {
           "source_urls": [
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01&coed=2026-12-11",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01&coed=2026-12-11",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2016-01-01&coed=2026-12-11",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2016-01-01&coed=2026-12-11",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01&coed=2026-12-11",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30&cosd=2016-01-01&coed=2026-12-11"
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01&coed=2026-12-12",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01&coed=2026-12-12",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2016-01-01&coed=2026-12-12",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2016-01-01&coed=2026-12-12",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01&coed=2026-12-12",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30&cosd=2016-01-01&coed=2026-12-12"
           ],
           "seed_commit": "def6a4d5a9a75e1a123476750a80b9aa5c8576da",
           "overlap_revisions": 0,
@@ -124,7 +124,7 @@
           "last_date": "2026-12-11"
         },
         "usdcad": {
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1797033600&interval=1d",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1797120000&interval=1d",
           "symbol": "CAD=X",
           "missing_close_rows_dropped": 8,
           "units": "CAD per 1 USD; positive return = USD appreciation",
@@ -135,7 +135,7 @@
           "last_date": "2026-12-11"
         },
         "usdtwd": {
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1797033600&interval=1d",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1797120000&interval=1d",
           "symbol": "TWD=X",
           "missing_close_rows_dropped": 8,
           "units": "TWD per 1 USD; positive return = USD appreciation",
@@ -173,7 +173,7 @@
         "sma200_gap": -0.005542672872478671,
         "macd_hist": 51.58684795509683,
         "atr_pct": 0.013619322088834969,
-        "calendar_age_days": 1,
+        "calendar_age_days": 2,
         "stale": false,
         "trend": "長短期均線之下"
       },
@@ -49293,7 +49293,7 @@
         "sma200_gap": -0.04175195445233104,
         "macd_hist": -10.96157473503996,
         "atr_pct": 0.01824934621756961,
-        "calendar_age_days": 1,
+        "calendar_age_days": 2,
         "stale": false,
         "trend": "長短期均線之下"
       },
@@ -98460,7 +98460,7 @@
         "sma200_gap": -0.1251598982242288,
         "macd_hist": -36.505207372611494,
         "atr_pct": 0.04286900702474627,
-        "calendar_age_days": 2,
+        "calendar_age_days": 3,
         "stale": false,
         "trend": "長短期均線之下"
       },
@@ -146970,7 +146970,7 @@
         "sma200_gap": -0.06559987390951527,
         "macd_hist": 2.1352710113770286,
         "atr_pct": 0.02525108877293209,
-        "calendar_age_days": 1,
+        "calendar_age_days": 2,
         "stale": false,
         "trend": "長短期均線之下"
       },
