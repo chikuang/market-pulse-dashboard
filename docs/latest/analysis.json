@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-13T19:59:36.257669+00:00",
+  "generated_at_utc": "2026-12-14T22:48:47.623289+00:00",
   "manifest": {
     "provider": "Yahoo Finance chart endpoint (unofficial)",
-    "fetched_at_utc": "2026-12-13T19:59:23.284712+00:00",
+    "fetched_at_utc": "2026-12-14T22:48:34.919800+00:00",
     "requested_as_of": null,
     "price_basis": "Unadjusted price indices; excludes dividends and FX conversion",
     "markets": {
@@ -19,8 +19,8 @@
         "rows": 2748,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797191963&interval=1d&events=history",
-        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797288514&interval=1d&events=history",
+        "cutoff_utc": "2026-12-14T22:48:34.919800+00:00",
         "missing_ohlc_rows_dropped": 0
       },
       "US": {
@@ -36,8 +36,8 @@
         "rows": 2752,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797191963&interval=1d&events=history",
-        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797288514&interval=1d&events=history",
+        "cutoff_utc": "2026-12-14T22:48:34.919800+00:00",
         "missing_ohlc_rows_dropped": 0
       },
       "TW": {
@@ -53,9 +53,9 @@
         "rows": 2657,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797191963&interval=1d&events=history",
-        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
-        "missing_ohlc_rows_dropped": 8
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797288514&interval=1d&events=history",
+        "cutoff_utc": "2026-12-14T22:48:34.919800+00:00",
+        "missing_ohlc_rows_dropped": 9
       },
       "NASDAQ": {
         "symbol": "^IXIC",
@@ -70,8 +70,8 @@
         "rows": 2752,
         "first_date": "2016-01-04",
         "last_date": "2026-12-11",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797191963&interval=1d&events=history",
-        "cutoff_utc": "2026-12-13T19:59:23.284712+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797288514&interval=1d&events=history",
+        "cutoff_utc": "2026-12-14T22:48:34.919800+00:00",
         "missing_ohlc_rows_dropped": 0
       }
     },
@@ -97,22 +97,22 @@
         },
         "rates": {
           "source_urls": [
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01&coed=2026-12-12",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01&coed=2026-12-12",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2016-01-01&coed=2026-12-12",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2016-01-01&coed=2026-12-12",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01&coed=2026-12-12",
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30&cosd=2016-01-01&coed=2026-12-12"
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01&coed=2026-12-13",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01&coed=2026-12-13",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2016-01-01&coed=2026-12-13",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2016-01-01&coed=2026-12-13",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01&coed=2026-12-13",
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30&cosd=2016-01-01&coed=2026-12-13"
           ],
           "seed_commit": "def6a4d5a9a75e1a123476750a80b9aa5c8576da",
           "overlap_revisions": 0,
           "seed_only_values": 0,
           "units": "percent per year; differences in percentage points",
           "file": "macro-rates.csv",
-          "sha256": "23aaef72723fb835895befaaeccd6a2b87acc79d74b414bdf5893a027fbfea1d",
+          "sha256": "e9da95bddaa3b6d5ade3437474917a131618637c7aeaf0770c478c381cde45d6",
           "rows": 2855,
           "first_date": "2016-01-04",
-          "last_date": "2026-12-10"
+          "last_date": "2026-12-11"
         },
         "vix": {
           "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
@@ -124,7 +124,7 @@
           "last_date": "2026-12-11"
         },
         "usdcad": {
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1797120000&interval=1d",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1797206400&interval=1d",
           "symbol": "CAD=X",
           "missing_close_rows_dropped": 8,
           "units": "CAD per 1 USD; positive return = USD appreciation",
@@ -135,7 +135,7 @@
           "last_date": "2026-12-11"
         },
         "usdtwd": {
-          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1797120000&interval=1d",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1797206400&interval=1d",
           "symbol": "TWD=X",
           "missing_close_rows_dropped": 8,
           "units": "TWD per 1 USD; positive return = USD appreciation",
@@ -173,7 +173,7 @@
         "sma200_gap": -0.005542672872478671,
         "macd_hist": 51.58684795509683,
         "atr_pct": 0.013619322088834969,
-        "calendar_age_days": 2,
+        "calendar_age_days": 3,
         "stale": false,
         "trend": "長短期均線之下"
       },
@@ -49293,7 +49293,7 @@
         "sma200_gap": -0.04175195445233104,
         "macd_hist": -10.96157473503996,
         "atr_pct": 0.01824934621756961,
-        "calendar_age_days": 2,
+        "calendar_age_days": 3,
         "stale": false,
         "trend": "長短期均線之下"
       },
@@ -98460,7 +98460,7 @@
         "sma200_gap": -0.1251598982242288,
         "macd_hist": -36.505207372611494,
         "atr_pct": 0.04286900702474627,
-        "calendar_age_days": 3,
+        "calendar_age_days": 4,
         "stale": false,
         "trend": "長短期均線之下"
       },
@@ -146970,7 +146970,7 @@
         "sma200_gap": -0.06559987390951527,
         "macd_hist": 2.1352710113770286,
         "atr_pct": 0.02525108877293209,
-        "calendar_age_days": 2,
+        "calendar_age_days": 3,
         "stale": false,
         "trend": "長短期均線之下"
       },
@@ -200730,19 +200730,18 @@
     },
     "series": {
       "rates": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "values": {
-          "DGS2": 4.78,
-          "DGS10": 4.93,
-          "DGS30": 5.3,
-          "T10YIE": 2.13,
-          "DFII10": 2.8,
-          "DFII30": 3.18
+          "DGS2": 4.74,
+          "DGS10": 4.88,
+          "DGS30": 5.26,
+          "T10YIE": 2.09,
+          "DFII10": 2.79,
+          "DFII30": 3.17
         },
         "units": "percent per year; differences in percentage points",
         "history": {
           "dates": [
-            "2023-11-30",
             "2023-12-01",
             "2023-12-04",
             "2023-12-05",
@@ -201497,10 +201496,10 @@
             "2026-12-07",
             "2026-12-08",
             "2026-12-09",
-            "2026-12-10"
+            "2026-12-10",
+            "2026-12-11"
           ],
           "DGS2": [
-            4.73,
             4.56,
             4.64,
             4.57,
@@ -202255,10 +202254,10 @@
             4.79,
             4.83,
             4.78,
-            4.78
+            4.78,
+            4.74
           ],
           "DGS10": [
-            4.37,
             4.22,
             4.28,
             4.18,
@@ -203013,10 +203012,10 @@
             5.01,
             5.01,
             4.92,
-            4.93
+            4.93,
+            4.88
           ],
           "DGS30": [
-            4.54,
             4.4,
             4.43,
             4.3,
@@ -203771,10 +203770,10 @@
             5.37,
             5.38,
             5.31,
-            5.3
+            5.3,
+            5.26
           ],
           "T10YIE": [
-            2.23,
             2.22,
             2.21,
             2.17,
@@ -204529,10 +204528,10 @@
             2.12,
             2.13,
             2.11,
-            2.13
+            2.13,
+            2.09
           ],
           "DFII10": [
-            2.14,
             2.0,
             2.07,
             2.01,
@@ -205287,10 +205286,10 @@
             2.89,
             2.88,
             2.81,
-            2.8
+            2.8,
+            2.79
           ],
           "DFII30": [
-            2.22,
             2.12,
             2.17,
             2.08,
@@ -206045,7 +206044,8 @@
             3.24,
             3.24,
             3.18,
-            3.18
+            3.18,
+            3.17
           ]
         }
       },

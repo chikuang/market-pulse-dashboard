@@ -1,6 +1,6 @@
 # Market Pulse 大盤研究報告
 
-建立時間（UTC）：2026-12-13T19:59:36.257669+00:00
+建立時間（UTC）：2026-12-14T22:48:47.623289+00:00
 
 本報告以供應商可取得的已完成日線為準；各市場最新日期可能不同。價格指數不含股息，亦未換匯。
 
@@ -118,7 +118,7 @@
 
 觀測日後第 2 個日曆日 00:00 UTC 才假設可用，按各交易所當地收盤向後對齊，觀測資料超過 10 日即不用；不往回填補。這是保守延遲假設，不是真實發布時間紀錄。歷史值採最新下載版本，未重建 ALFRED 當時版本；仍可能受資料修訂影響，不能稱為完整 point-in-time 回測。
 
-- rates 最新來源日期：2026-12-10；percent per year; differences in percentage points。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
+- rates 最新來源日期：2026-12-11；percent per year; differences in percentage points。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
 - vix 最新來源日期：2026-12-11；VIX index points (30-day implied volatility, annualized %)。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
 - usdcad 最新來源日期：2026-12-11；CAD per 1 USD; positive return = USD appreciation。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
 - usdtwd 最新來源日期：2026-12-11；TWD per 1 USD; positive return = USD appreciation。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
