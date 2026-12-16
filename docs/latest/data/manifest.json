@@ -1,6 +1,6 @@
 {
   "provider": "Yahoo Finance chart endpoint (unofficial)",
-  "fetched_at_utc": "2026-12-16T01:17:44.846905+00:00",
+  "fetched_at_utc": "2026-12-16T16:02:17.689647+00:00",
   "requested_as_of": null,
   "price_basis": "Unadjusted price indices; excludes dividends and FX conversion",
   "markets": {
@@ -13,12 +13,12 @@
       "close": "16:00",
       "color": "#53d3ad",
       "file": "CA.csv",
-      "sha256": "b0ef05c91df79eb6e82985cf0c33a54eab43bf4eb17eb3c75000248ae1940735",
-      "rows": 2749,
+      "sha256": "0faf3bb46e1e87a7fac567141d384ca3d60309d6c0afe35aad8e00723d7e2c8a",
+      "rows": 2750,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-14",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797383864&interval=1d&events=history",
-      "cutoff_utc": "2026-12-16T01:17:44.846905+00:00",
+      "last_date": "2026-12-15",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797436937&interval=1d&events=history",
+      "cutoff_utc": "2026-12-16T16:02:17.689647+00:00",
       "missing_ohlc_rows_dropped": 0
     },
     "US": {
@@ -30,12 +30,12 @@
       "close": "16:00",
       "color": "#82aaff",
       "file": "US.csv",
-      "sha256": "9594c7fa21f1c4600c7642fbfa96b6fa9defb3c425d74a8e5038cc5d27199c00",
-      "rows": 2753,
+      "sha256": "24e8f7b87ed499b952e6adec95523b8c956958de3632844e9fa7fdb63e87ddba",
+      "rows": 2754,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-14",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797383864&interval=1d&events=history",
-      "cutoff_utc": "2026-12-16T01:17:44.846905+00:00",
+      "last_date": "2026-12-15",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797436937&interval=1d&events=history",
+      "cutoff_utc": "2026-12-16T16:02:17.689647+00:00",
       "missing_ohlc_rows_dropped": 0
     },
     "TW": {
@@ -47,12 +47,12 @@
       "close": "13:30",
       "color": "#ffb66e",
       "file": "TW.csv",
-      "sha256": "cb8fb8a8683e78cbeec082800367e7beed0b6e861f2bc805248ba8a136ab07c7",
-      "rows": 2658,
+      "sha256": "ba74461c82bfd7d169d8f71bd4121185d6a45887fca7190f296fe6c224863b1e",
+      "rows": 2659,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-14",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797383864&interval=1d&events=history",
-      "cutoff_utc": "2026-12-16T01:17:44.846905+00:00",
+      "last_date": "2026-12-15",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797436937&interval=1d&events=history",
+      "cutoff_utc": "2026-12-16T16:02:17.689647+00:00",
       "missing_ohlc_rows_dropped": 9
     },
     "NASDAQ": {
@@ -64,12 +64,12 @@
       "close": "16:00",
       "color": "#bd9bff",
       "file": "NASDAQ.csv",
-      "sha256": "7634ecc9efa26bfedaca2e43d62937cc22f898fbcd6206b4d448370a5ee7ccfe",
-      "rows": 2753,
+      "sha256": "72e10e048b613c6e67b0d360c32d8e41a422b113176a24961037808e07fc39f8",
+      "rows": 2754,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-14",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797383864&interval=1d&events=history",
-      "cutoff_utc": "2026-12-16T01:17:44.846905+00:00",
+      "last_date": "2026-12-15",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797436937&interval=1d&events=history",
+      "cutoff_utc": "2026-12-16T16:02:17.689647+00:00",
       "missing_ohlc_rows_dropped": 0
     }
   },
@@ -116,10 +116,10 @@
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "units": "VIX index points (30-day implied volatility, annualized %)",
         "file": "macro-vix.csv",
-        "sha256": "8d8255c4699109627c523658392f0655ccec74abf384f8f5be04d514b1944980",
-        "rows": 2787,
+        "sha256": "cf320e8dcd42ef60678288380646befc1fa636efa6ebdb72e32f3002f1ce0f3f",
+        "rows": 2788,
         "first_date": "2016-01-04",
-        "last_date": "2026-12-14"
+        "last_date": "2026-12-15"
       },
       "usdcad": {
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1797379200&interval=1d",
