@@ -9,8 +9,8 @@ from .models import pipeline
 from .evaluation import (BOOTSTRAP_REPETITIONS, evaluation_start, validate_span, regime_labels,
                          bootstrap_indices, paired_improvement, summarize_slice)
 
-VARIANTS = {"technical": "原技術模型（共同樣本）", "rates": "技術＋利率", "vix": "技術＋VIX", "fx": "技術＋匯率",
-            "rates_vix": "技術＋利率＋VIX", "rates_fx": "技術＋利率＋匯率", "vix_fx": "技術＋VIX＋匯率", "all": "技術＋全部"}
+VARIANTS = {"technical": "Technical (matched sample)", "rates": "Technical + Rates", "vix": "Technical + VIX", "fx": "Technical + FX",
+            "rates_vix": "Technical + Rates + VIX", "rates_fx": "Technical + Rates + FX", "vix_fx": "Technical + VIX + FX", "all": "Technical + All"}
 VARIANT_GROUPS = {"technical": [], "rates": ['rates'], "vix": ['vix'], "fx": ['fx'],
                   "rates_vix": ['rates', 'vix'], "rates_fx": ['rates', 'fx'], "vix_fx": ['vix', 'fx'], "all": list(GROUPS)}
 
