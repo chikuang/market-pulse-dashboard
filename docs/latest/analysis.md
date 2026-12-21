@@ -1,301 +1,301 @@
-# Market Pulse 大盤研究報告
+# Market Pulse research report
 
-建立時間（UTC）：2026-12-21T16:14:10.516383+00:00
+Generated 2026-12-21T16:26:45.409800+00:00 UTC
 
-本報告以供應商可取得的已完成日線為準；各市場最新日期可能不同。價格指數不含股息，亦未換匯。
+Each index uses its latest available completed session. Dates may differ. Returns exclude dividends and currency conversion.
 
-| 市場 | 資料日期 | 收盤 | 20日報酬 | 年初至今 | K / D | RSI | 年化波動 |
+| Market | Date | Close | 20-day return | Year to date | K / D | RSI | Annualized volatility |
 |---|---|---:|---:|---:|---:|---:|---:|
-| S&P/TSX 綜合指數 | 2026-12-18 | 34,779.30 | +4.79% | +9.67% | 32.6 / 32.4 | 47.6 | 15.8% |
+| S&P/TSX Composite | 2026-12-18 | 34,779.30 | +4.79% | +9.67% | 32.6 / 32.4 | 47.6 | 15.8% |
 | S&P 500 | 2026-12-18 | 7,301.33 | +1.75% | +6.66% | 55.9 / 37.7 | 52.0 | 30.0% |
-| 台灣加權指數 | 2026-12-18 | 38,437.38 | +6.67% | +32.71% | 45.7 / 31.1 | 45.2 | 54.3% |
-| Nasdaq 綜合指數 | 2026-12-18 | 24,888.18 | +4.23% | +7.08% | 63.7 / 43.4 | 55.7 | 40.6% |
+| Taiwan Weighted Index | 2026-12-18 | 38,437.38 | +6.67% | +32.71% | 45.7 / 31.1 | 45.2 | 54.3% |
+| Nasdaq Composite | 2026-12-18 | 24,888.18 | +4.23% | +7.08% | 63.7 / 43.4 | 55.7 | 40.6% |
 
-## 趨勢與預測
+## Trends and forecasts
 
-預測是從所列資料日期起算的 5／20 個當地交易日；若資料已過期，不能當作今天的預測。80% 區間來自樣本外殘差的 10／90 分位數，並非保證覆蓋率。
+Forecasts cover 5 or 20 local trading days from each market’s date. Refresh stale data before interpreting a forecast. The 80% band uses the 10th and 90th percentiles of past out-of-sample errors. Future coverage can vary.
 
-### S&P/TSX 綜合指數
+### S&P/TSX Composite
 
-長短期均線之下；距 200 日均線 -0.39%，距下載期間最高收盤價 -5.89%。K 高於 D；MACD 柱狀值 負。
-- 5 交易日：點預測 +0.34%；80% 經驗誤差帶 -1.67% 至 +2.45%。349 次不重疊樣本外預測，MAE 1.47%（不變基準 1.49%、歷史平均 1.48%）；方向準確率 53.6%（永遠看漲 60.5%）。MAE 優於兩個基準。
-- 20 交易日：點預測 +1.25%；80% 經驗誤差帶 -3.33% 至 +5.82%。87 次不重疊樣本外預測，MAE 3.38%（不變基準 3.38%、歷史平均 3.25%）；方向準確率 47.1%（永遠看漲 70.1%）。MAE 未同時優於兩個基準，預測優勢尚未成立。
+Below both moving averages. Distance from the 200-day average is -0.39%. Drawdown from the highest close is -5.89%. K is above D. The MACD histogram is zero or negative.
+- 5 trading days. Forecast return +0.34%, with an 80% empirical band of -1.67% to +2.45%. Across 349 non-overlapping out-of-sample forecasts, MAE was 1.47% (no change 1.49%, historical mean 1.48%). Directional accuracy was 53.6% (always up 60.5%). MAE beats both benchmarks.
+- 20 trading days. Forecast return +1.25%, with an 80% empirical band of -3.33% to +5.82%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.38% (no change 3.38%, historical mean 3.25%). Directional accuracy was 47.1% (always up 70.1%). MAE does not beat both benchmarks.
 
 ### S&P 500
 
-長短期趨勢分歧；距 200 日均線 -1.06%，距下載期間最高收盤價 -6.62%。K 高於 D；MACD 柱狀值 正。
-- 5 交易日：點預測 +0.30%；80% 經驗誤差帶 -2.86% 至 +3.01%。350 次不重疊樣本外預測，MAE 1.86%（不變基準 1.84%、歷史平均 1.81%）；方向準確率 54.3%（永遠看漲 60.6%）。MAE 未同時優於兩個基準，預測優勢尚未成立。
-- 20 交易日：點預測 +1.88%；80% 經驗誤差帶 -4.14% 至 +6.39%。87 次不重疊樣本外預測，MAE 3.69%（不變基準 3.95%、歷史平均 3.73%）；方向準確率 63.2%（永遠看漲 65.5%）。MAE 優於兩個基準。
+Mixed short- and long-term trends. Distance from the 200-day average is -1.06%. Drawdown from the highest close is -6.62%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.30%, with an 80% empirical band of -2.86% to +3.01%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.86% (no change 1.84%, historical mean 1.81%). Directional accuracy was 54.3% (always up 60.6%). MAE does not beat both benchmarks.
+- 20 trading days. Forecast return +1.88%, with an 80% empirical band of -4.14% to +6.39%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.69% (no change 3.95%, historical mean 3.73%). Directional accuracy was 63.2% (always up 65.5%). MAE beats both benchmarks.
 
-### 台灣加權指數
+### Taiwan Weighted Index
 
-長短期均線之下；距 200 日均線 -8.81%，距下載期間最高收盤價 -22.85%。K 高於 D；MACD 柱狀值 正。
-- 5 交易日：點預測 +1.10%；80% 經驗誤差帶 -2.30% 至 +4.45%。338 次不重疊樣本外預測，MAE 2.25%（不變基準 2.28%、歷史平均 2.25%）；方向準確率 58.0%（永遠看漲 60.1%）。MAE 優於兩個基準。
-- 20 交易日：點預測 +5.80%；80% 經驗誤差帶 -1.17% 至 +13.18%。84 次不重疊樣本外預測，MAE 4.40%（不變基準 4.56%、歷史平均 4.33%）；方向準確率 64.3%（永遠看漲 65.5%）。MAE 未同時優於兩個基準，預測優勢尚未成立。
+Below both moving averages. Distance from the 200-day average is -8.81%. Drawdown from the highest close is -22.85%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +1.10%, with an 80% empirical band of -2.30% to +4.45%. Across 338 non-overlapping out-of-sample forecasts, MAE was 2.25% (no change 2.28%, historical mean 2.25%). Directional accuracy was 58.0% (always up 60.1%). MAE beats both benchmarks.
+- 20 trading days. Forecast return +5.80%, with an 80% empirical band of -1.17% to +13.18%. Across 84 non-overlapping out-of-sample forecasts, MAE was 4.40% (no change 4.56%, historical mean 4.33%). Directional accuracy was 64.3% (always up 65.5%). MAE does not beat both benchmarks.
 
-### Nasdaq 綜合指數
+### Nasdaq Composite
 
-長短期趨勢分歧；距 200 日均線 -1.52%，距下載期間最高收盤價 -9.82%。K 高於 D；MACD 柱狀值 正。
-- 5 交易日：點預測 +0.28%；80% 經驗誤差帶 -3.92% 至 +3.46%。350 次不重疊樣本外預測，MAE 2.37%（不變基準 2.37%、歷史平均 2.34%）；方向準確率 56.0%（永遠看漲 57.7%）。MAE 未同時優於兩個基準，預測優勢尚未成立。
-- 20 交易日：點預測 +2.44%；80% 經驗誤差帶 -6.99% 至 +8.28%。87 次不重疊樣本外預測，MAE 5.09%（不變基準 5.24%、歷史平均 5.02%）；方向準確率 60.9%（永遠看漲 62.1%）。MAE 未同時優於兩個基準，預測優勢尚未成立。
+Mixed short- and long-term trends. Distance from the 200-day average is -1.52%. Drawdown from the highest close is -9.82%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.28%, with an 80% empirical band of -3.92% to +3.46%. Across 350 non-overlapping out-of-sample forecasts, MAE was 2.37% (no change 2.37%, historical mean 2.34%). Directional accuracy was 56.0% (always up 57.7%). MAE does not beat both benchmarks.
+- 20 trading days. Forecast return +2.44%, with an 80% empirical band of -6.99% to +8.28%. Across 87 non-overlapping out-of-sample forecasts, MAE was 5.09% (no change 5.24%, historical mean 5.02%). Directional accuracy was 60.9% (always up 62.1%). MAE does not beat both benchmarks.
 
-## 利率、VIX、匯率：共同樣本比較
+## Rates, VIX and exchange rates
 
-八組模型使用完全相同的訓練列、預測起點與目標日；標準化、PCA 與 Ridge 每次僅擬合訓練集。MAE 改善為相對技術模型的誤差下降比例，正值較好。主頁點預測仍為原技術模型，沒有按這份測試集自動挑選贏家。
+All eight models share training observations, forecast dates and target dates. Each fit uses training data alone for scaling, PCA and ridge regression. Positive improvement means lower MAE than the technical model. The dashboard keeps the original technical forecast regardless of the test ranking.
 
-| 市場／期間 | 模型 | 次數 | MAE | 相對改善 | MAE 差 95% 區間（百分點） | 方向準確率 |
+| Market / horizon | Model | Forecasts | MAE | Improvement | 95% CI for MAE difference (pp) | Directional accuracy |
 |---|---|---:|---:|---:|---:|---:|
-| 加拿大 5日 | 原技術模型（共同樣本） | 349 | 1.475% | +0.00% | — | 53.6% |
-| 加拿大 5日 | 技術＋利率 | 349 | 1.540% | -4.47% | [-0.131, -0.008] | 50.4% |
-| 加拿大 5日 | 技術＋VIX | 349 | 1.492% | -1.19% | [-0.054, +0.010] | 53.9% |
-| 加拿大 5日 | 技術＋匯率 | 349 | 1.513% | -2.60% | [-0.108, +0.007] | 54.7% |
-| 加拿大 5日 | 技術＋利率＋VIX | 349 | 1.549% | -5.03% | [-0.138, -0.017] | 54.2% |
-| 加拿大 5日 | 技術＋利率＋匯率 | 349 | 1.541% | -4.47% | [-0.135, -0.002] | 56.4% |
-| 加拿大 5日 | 技術＋VIX＋匯率 | 349 | 1.512% | -2.57% | [-0.082, +0.000] | 52.7% |
-| 加拿大 5日 | 技術＋全部 | 349 | 1.546% | -4.86% | [-0.139, -0.009] | 54.2% |
-| 加拿大 20日 | 原技術模型（共同樣本） | 87 | 3.383% | +0.00% | — | 47.1% |
-| 加拿大 20日 | 技術＋利率 | 87 | 3.366% | +0.48% | [-0.429, +0.450] | 50.6% |
-| 加拿大 20日 | 技術＋VIX | 87 | 3.445% | -1.83% | [-0.373, +0.155] | 56.3% |
-| 加拿大 20日 | 技術＋匯率 | 87 | 3.438% | -1.64% | [-0.147, +0.026] | 47.1% |
-| 加拿大 20日 | 技術＋利率＋VIX | 87 | 3.392% | -0.27% | [-0.416, +0.403] | 49.4% |
-| 加拿大 20日 | 技術＋利率＋匯率 | 87 | 3.513% | -3.84% | [-0.629, +0.360] | 47.1% |
-| 加拿大 20日 | 技術＋VIX＋匯率 | 87 | 3.443% | -1.80% | [-0.340, +0.150] | 51.7% |
-| 加拿大 20日 | 技術＋全部 | 87 | 3.500% | -3.46% | [-0.622, +0.396] | 49.4% |
-| 美國 5日 | 原技術模型（共同樣本） | 350 | 1.862% | +0.00% | — | 54.3% |
-| 美國 5日 | 技術＋利率 | 350 | 1.866% | -0.20% | [-0.054, +0.046] | 53.7% |
-| 美國 5日 | 技術＋VIX | 350 | 1.852% | +0.53% | [-0.016, +0.050] | 52.0% |
-| 美國 5日 | 技術＋匯率 | 350 | 1.864% | -0.10% | [-0.023, +0.022] | 53.1% |
-| 美國 5日 | 技術＋利率＋VIX | 350 | 1.881% | -1.03% | [-0.070, +0.030] | 53.4% |
-| 美國 5日 | 技術＋利率＋匯率 | 350 | 1.861% | +0.07% | [-0.048, +0.051] | 53.7% |
-| 美國 5日 | 技術＋VIX＋匯率 | 350 | 1.855% | +0.36% | [-0.032, +0.058] | 51.4% |
-| 美國 5日 | 技術＋全部 | 350 | 1.880% | -0.97% | [-0.070, +0.032] | 51.7% |
-| 美國 20日 | 原技術模型（共同樣本） | 87 | 3.690% | +0.00% | — | 63.2% |
-| 美國 20日 | 技術＋利率 | 87 | 3.718% | -0.75% | [-0.381, +0.320] | 63.2% |
-| 美國 20日 | 技術＋VIX | 87 | 3.767% | -2.09% | [-0.324, +0.074] | 62.1% |
-| 美國 20日 | 技術＋匯率 | 87 | 3.737% | -1.26% | [-0.168, +0.068] | 60.9% |
-| 美國 20日 | 技術＋利率＋VIX | 87 | 3.785% | -2.57% | [-0.446, +0.248] | 60.9% |
-| 美國 20日 | 技術＋利率＋匯率 | 87 | 3.712% | -0.61% | [-0.386, +0.319] | 63.2% |
-| 美國 20日 | 技術＋VIX＋匯率 | 87 | 3.798% | -2.94% | [-0.366, +0.080] | 56.3% |
-| 美國 20日 | 技術＋全部 | 87 | 3.792% | -2.75% | [-0.463, +0.242] | 57.5% |
-| 台灣 5日 | 原技術模型（共同樣本） | 338 | 2.245% | +0.00% | — | 58.0% |
-| 台灣 5日 | 技術＋利率 | 338 | 2.303% | -2.55% | [-0.105, -0.010] | 53.8% |
-| 台灣 5日 | 技術＋VIX | 338 | 2.259% | -0.59% | [-0.036, +0.007] | 57.7% |
-| 台灣 5日 | 技術＋匯率 | 338 | 2.247% | -0.08% | [-0.025, +0.021] | 58.9% |
-| 台灣 5日 | 技術＋利率＋VIX | 338 | 2.303% | -2.57% | [-0.111, -0.008] | 54.4% |
-| 台灣 5日 | 技術＋利率＋匯率 | 338 | 2.283% | -1.69% | [-0.088, +0.009] | 54.7% |
-| 台灣 5日 | 技術＋VIX＋匯率 | 338 | 2.253% | -0.33% | [-0.039, +0.022] | 60.1% |
-| 台灣 5日 | 技術＋全部 | 338 | 2.296% | -2.27% | [-0.103, -0.002] | 54.7% |
-| 台灣 20日 | 原技術模型（共同樣本） | 84 | 4.401% | +0.00% | — | 64.3% |
-| 台灣 20日 | 技術＋利率 | 84 | 4.623% | -5.05% | [-0.807, +0.382] | 61.9% |
-| 台灣 20日 | 技術＋VIX | 84 | 4.391% | +0.22% | [-0.057, +0.070] | 63.1% |
-| 台灣 20日 | 技術＋匯率 | 84 | 4.416% | -0.34% | [-0.113, +0.088] | 60.7% |
-| 台灣 20日 | 技術＋利率＋VIX | 84 | 4.630% | -5.21% | [-0.841, +0.399] | 61.9% |
-| 台灣 20日 | 技術＋利率＋匯率 | 84 | 4.496% | -2.15% | [-0.624, +0.441] | 63.1% |
-| 台灣 20日 | 技術＋VIX＋匯率 | 84 | 4.415% | -0.31% | [-0.144, +0.116] | 61.9% |
-| 台灣 20日 | 技術＋全部 | 84 | 4.560% | -3.60% | [-0.686, +0.371] | 61.9% |
-| 美國・比較 5日 | 原技術模型（共同樣本） | 350 | 2.373% | +0.00% | — | 56.0% |
-| 美國・比較 5日 | 技術＋利率 | 350 | 2.381% | -0.32% | [-0.071, +0.059] | 54.9% |
-| 美國・比較 5日 | 技術＋VIX | 350 | 2.399% | -1.08% | [-0.079, +0.007] | 54.0% |
-| 美國・比較 5日 | 技術＋匯率 | 350 | 2.397% | -1.00% | [-0.066, +0.007] | 56.3% |
-| 美國・比較 5日 | 技術＋利率＋VIX | 350 | 2.391% | -0.76% | [-0.091, +0.055] | 56.3% |
-| 美國・比較 5日 | 技術＋利率＋匯率 | 350 | 2.377% | -0.15% | [-0.062, +0.058] | 53.7% |
-| 美國・比較 5日 | 技術＋VIX＋匯率 | 350 | 2.408% | -1.44% | [-0.084, +0.004] | 53.7% |
-| 美國・比較 5日 | 技術＋全部 | 350 | 2.376% | -0.13% | [-0.067, +0.064] | 54.9% |
-| 美國・比較 20日 | 原技術模型（共同樣本） | 87 | 5.092% | +0.00% | — | 60.9% |
-| 美國・比較 20日 | 技術＋利率 | 87 | 5.122% | -0.59% | [-0.356, +0.339] | 59.8% |
-| 美國・比較 20日 | 技術＋VIX | 87 | 5.116% | -0.46% | [-0.237, +0.103] | 60.9% |
-| 美國・比較 20日 | 技術＋匯率 | 87 | 5.079% | +0.27% | [-0.201, +0.225] | 52.9% |
-| 美國・比較 20日 | 技術＋利率＋VIX | 87 | 5.098% | -0.12% | [-0.363, +0.377] | 58.6% |
-| 美國・比較 20日 | 技術＋利率＋匯率 | 87 | 5.095% | -0.06% | [-0.338, +0.354] | 57.5% |
-| 美國・比較 20日 | 技術＋VIX＋匯率 | 87 | 5.165% | -1.42% | [-0.368, +0.168] | 54.0% |
-| 美國・比較 20日 | 技術＋全部 | 87 | 5.096% | -0.08% | [-0.343, +0.359] | 58.6% |
+| Canada 5 days | Technical (matched sample) | 349 | 1.475% | +0.00% | — | 53.6% |
+| Canada 5 days | Technical + Rates | 349 | 1.540% | -4.47% | [-0.131, -0.008] | 50.4% |
+| Canada 5 days | Technical + VIX | 349 | 1.492% | -1.19% | [-0.054, +0.010] | 53.9% |
+| Canada 5 days | Technical + FX | 349 | 1.513% | -2.60% | [-0.108, +0.007] | 54.7% |
+| Canada 5 days | Technical + Rates + VIX | 349 | 1.549% | -5.03% | [-0.138, -0.017] | 54.2% |
+| Canada 5 days | Technical + Rates + FX | 349 | 1.541% | -4.47% | [-0.135, -0.002] | 56.4% |
+| Canada 5 days | Technical + VIX + FX | 349 | 1.512% | -2.57% | [-0.082, +0.000] | 52.7% |
+| Canada 5 days | Technical + All | 349 | 1.546% | -4.86% | [-0.139, -0.009] | 54.2% |
+| Canada 20 days | Technical (matched sample) | 87 | 3.383% | +0.00% | — | 47.1% |
+| Canada 20 days | Technical + Rates | 87 | 3.366% | +0.48% | [-0.429, +0.450] | 50.6% |
+| Canada 20 days | Technical + VIX | 87 | 3.445% | -1.83% | [-0.373, +0.155] | 56.3% |
+| Canada 20 days | Technical + FX | 87 | 3.438% | -1.64% | [-0.147, +0.026] | 47.1% |
+| Canada 20 days | Technical + Rates + VIX | 87 | 3.392% | -0.27% | [-0.416, +0.403] | 49.4% |
+| Canada 20 days | Technical + Rates + FX | 87 | 3.513% | -3.84% | [-0.629, +0.360] | 47.1% |
+| Canada 20 days | Technical + VIX + FX | 87 | 3.443% | -1.80% | [-0.340, +0.150] | 51.7% |
+| Canada 20 days | Technical + All | 87 | 3.500% | -3.46% | [-0.622, +0.396] | 49.4% |
+| US 5 days | Technical (matched sample) | 350 | 1.862% | +0.00% | — | 54.3% |
+| US 5 days | Technical + Rates | 350 | 1.866% | -0.20% | [-0.054, +0.046] | 53.7% |
+| US 5 days | Technical + VIX | 350 | 1.852% | +0.53% | [-0.016, +0.050] | 52.0% |
+| US 5 days | Technical + FX | 350 | 1.864% | -0.10% | [-0.023, +0.022] | 53.1% |
+| US 5 days | Technical + Rates + VIX | 350 | 1.881% | -1.03% | [-0.070, +0.030] | 53.4% |
+| US 5 days | Technical + Rates + FX | 350 | 1.861% | +0.07% | [-0.048, +0.051] | 53.7% |
+| US 5 days | Technical + VIX + FX | 350 | 1.855% | +0.36% | [-0.032, +0.058] | 51.4% |
+| US 5 days | Technical + All | 350 | 1.880% | -0.97% | [-0.070, +0.032] | 51.7% |
+| US 20 days | Technical (matched sample) | 87 | 3.690% | +0.00% | — | 63.2% |
+| US 20 days | Technical + Rates | 87 | 3.718% | -0.75% | [-0.381, +0.320] | 63.2% |
+| US 20 days | Technical + VIX | 87 | 3.767% | -2.09% | [-0.324, +0.074] | 62.1% |
+| US 20 days | Technical + FX | 87 | 3.737% | -1.26% | [-0.168, +0.068] | 60.9% |
+| US 20 days | Technical + Rates + VIX | 87 | 3.785% | -2.57% | [-0.446, +0.248] | 60.9% |
+| US 20 days | Technical + Rates + FX | 87 | 3.712% | -0.61% | [-0.386, +0.319] | 63.2% |
+| US 20 days | Technical + VIX + FX | 87 | 3.798% | -2.94% | [-0.366, +0.080] | 56.3% |
+| US 20 days | Technical + All | 87 | 3.792% | -2.75% | [-0.463, +0.242] | 57.5% |
+| Taiwan 5 days | Technical (matched sample) | 338 | 2.245% | +0.00% | — | 58.0% |
+| Taiwan 5 days | Technical + Rates | 338 | 2.303% | -2.55% | [-0.105, -0.010] | 53.8% |
+| Taiwan 5 days | Technical + VIX | 338 | 2.259% | -0.59% | [-0.036, +0.007] | 57.7% |
+| Taiwan 5 days | Technical + FX | 338 | 2.247% | -0.08% | [-0.025, +0.021] | 58.9% |
+| Taiwan 5 days | Technical + Rates + VIX | 338 | 2.303% | -2.57% | [-0.111, -0.008] | 54.4% |
+| Taiwan 5 days | Technical + Rates + FX | 338 | 2.283% | -1.69% | [-0.088, +0.009] | 54.7% |
+| Taiwan 5 days | Technical + VIX + FX | 338 | 2.253% | -0.33% | [-0.039, +0.022] | 60.1% |
+| Taiwan 5 days | Technical + All | 338 | 2.296% | -2.27% | [-0.103, -0.002] | 54.7% |
+| Taiwan 20 days | Technical (matched sample) | 84 | 4.401% | +0.00% | — | 64.3% |
+| Taiwan 20 days | Technical + Rates | 84 | 4.623% | -5.05% | [-0.807, +0.382] | 61.9% |
+| Taiwan 20 days | Technical + VIX | 84 | 4.391% | +0.22% | [-0.057, +0.070] | 63.1% |
+| Taiwan 20 days | Technical + FX | 84 | 4.416% | -0.34% | [-0.113, +0.088] | 60.7% |
+| Taiwan 20 days | Technical + Rates + VIX | 84 | 4.630% | -5.21% | [-0.841, +0.399] | 61.9% |
+| Taiwan 20 days | Technical + Rates + FX | 84 | 4.496% | -2.15% | [-0.624, +0.441] | 63.1% |
+| Taiwan 20 days | Technical + VIX + FX | 84 | 4.415% | -0.31% | [-0.144, +0.116] | 61.9% |
+| Taiwan 20 days | Technical + All | 84 | 4.560% | -3.60% | [-0.686, +0.371] | 61.9% |
+| US comparison 5 days | Technical (matched sample) | 350 | 2.373% | +0.00% | — | 56.0% |
+| US comparison 5 days | Technical + Rates | 350 | 2.381% | -0.32% | [-0.071, +0.059] | 54.9% |
+| US comparison 5 days | Technical + VIX | 350 | 2.399% | -1.08% | [-0.079, +0.007] | 54.0% |
+| US comparison 5 days | Technical + FX | 350 | 2.397% | -1.00% | [-0.066, +0.007] | 56.3% |
+| US comparison 5 days | Technical + Rates + VIX | 350 | 2.391% | -0.76% | [-0.091, +0.055] | 56.3% |
+| US comparison 5 days | Technical + Rates + FX | 350 | 2.377% | -0.15% | [-0.062, +0.058] | 53.7% |
+| US comparison 5 days | Technical + VIX + FX | 350 | 2.408% | -1.44% | [-0.084, +0.004] | 53.7% |
+| US comparison 5 days | Technical + All | 350 | 2.376% | -0.13% | [-0.067, +0.064] | 54.9% |
+| US comparison 20 days | Technical (matched sample) | 87 | 5.092% | +0.00% | — | 60.9% |
+| US comparison 20 days | Technical + Rates | 87 | 5.122% | -0.59% | [-0.356, +0.339] | 59.8% |
+| US comparison 20 days | Technical + VIX | 87 | 5.116% | -0.46% | [-0.237, +0.103] | 60.9% |
+| US comparison 20 days | Technical + FX | 87 | 5.079% | +0.27% | [-0.201, +0.225] | 52.9% |
+| US comparison 20 days | Technical + Rates + VIX | 87 | 5.098% | -0.12% | [-0.363, +0.377] | 58.6% |
+| US comparison 20 days | Technical + Rates + FX | 87 | 5.095% | -0.06% | [-0.338, +0.354] | 57.5% |
+| US comparison 20 days | Technical + VIX + FX | 87 | 5.165% | -1.42% | [-0.368, +0.168] | 54.0% |
+| US comparison 20 days | Technical + All | 87 | 5.096% | -0.08% | [-0.343, +0.359] | 58.6% |
 
-區間採配對循環區塊 bootstrap：每塊 5 次預測、4,000 次抽樣、seed=42。差值為原模型絕對誤差減新模型絕對誤差；區間跨 0 代表改善證據不足。整體改善 p 值對三個主要市場、兩個期限、七個新增組合共 42 次比較作 Holm 校正；各狀態／年度的區間未校正，只作診斷。20 日期限或空頭子群樣本仍較少。JSON 另列前／後半段誤差差值、全部預測、訓練日期雜湊及各來源對齊日期。
+The paired circular block bootstrap uses blocks of five forecasts and 4,000 resamples (seed 42). The difference is baseline absolute error minus model absolute error. An interval crossing zero gives no clear evidence of improvement. The Holm adjustment covers 42 overall tests across three markets, two horizons and seven additional models. Annual and regime intervals are unadjusted diagnostics. Some 20-day and bear market groups are small. The JSON file contains time splits, predictions, training date hashes and source dates.
 
-### 總經資料與時點
+### Macroeconomic data and timing
 
-利率整合 Leo-CZ/fed-rates-dashboard 的固定版本歷史資料，再從 FRED 延伸與更新。若 FRED 下載失敗，改用美國財政部殖利率，並以 10 年期名目殖利率減去同日實質殖利率計算通膨損益兩平率。資料包括2／10／30 年美債、10 年通膨損益兩平率、10／30 年實質殖利率。VIX 使用 Cboe 官方收盤；匯率使用 Yahoo CAD=X、TWD=X，分別為每 1 美元可兌換的 CAD、TWD，正報酬代表美元升值。
+A fixed snapshot of Leo-CZ/fed-rates-dashboard supplies historical rates. FRED provides updates, with US Treasury yields as a fallback. Series include 2-, 10- and 30-year nominal yields, 10- and 30-year real yields and 10-year breakeven inflation. The fallback computes breakeven inflation as the nominal yield minus the real yield for the same date and maturity. VIX uses Cboe closes. Yahoo CAD=X and TWD=X quote local currency per US dollar. Positive returns indicate a stronger dollar.
 
-觀測日後第 2 個日曆日 00:00 UTC 才假設可用，按各交易所當地收盤向後對齊，觀測資料超過 10 日即不用；不往回填補。這是保守延遲假設，不是真實發布時間紀錄。歷史值採最新下載版本，未重建 ALFRED 當時版本；仍可能受資料修訂影響，不能稱為完整 point-in-time 回測。
+The model assumes observations become available at 00:00 UTC two calendar days later. Each local close uses the latest available observation up to ten days old. Actual release times can vary. The analysis uses revised history and cannot reconstruct all data available at the time.
 
-本次更新使用美國財政部備援資料。
+This update used the US Treasury fallback.
 
-- rates 最新來源日期：2026-12-18；percent per year; differences in percentage points。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
-- vix 最新來源日期：2026-12-18；VIX index points (30-day implied volatility, annualized %)。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
-- usdcad 最新來源日期：2026-12-18；CAD per 1 USD; positive return = USD appreciation。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
-- usdtwd 最新來源日期：2026-12-18；TWD per 1 USD; positive return = USD appreciation。最新來源值不一定已供當天模型使用，對齊日期見 JSON。
+- rates as of 2026-12-18 (percent per year; differences in percentage points). The latest value may postdate the model cutoff. See the JSON for dates used.
+- vix as of 2026-12-18 (VIX index points (30-day implied volatility, annualized %)). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdcad as of 2026-12-18 (CAD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdtwd as of 2026-12-18 (TWD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
 
-[利率來源 repo](https://github.com/Leo-CZ/fed-rates-dashboard) · [FRED](https://fred.stlouisfed.org/) · [美國財政部](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed) · [Cboe VIX 歷史資料](https://www.cboe.com/tradable_products/vix/vix_historical_data) · [ALFRED 修訂版本說明](https://alfred.stlouisfed.org/docs/alfred_capturing_data.pdf)
+[Historical rates](https://github.com/Leo-CZ/fed-rates-dashboard) · [FRED](https://fred.stlouisfed.org/) · [US Treasury](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed) · [Cboe VIX history](https://www.cboe.com/tradable_products/vix/vix_historical_data) · [ALFRED data vintages](https://alfred.stlouisfed.org/docs/alfred_capturing_data.pdf)
 
 
-## 長期與市場狀態穩定性
+## Stability over time and across market conditions
 
-事先固定：多頭＝當時收盤≥200 日均線；空頭＝收盤<200 日均線。高波動＝自身20日年化波動≥之前756交易日的75分位數（至少252筆，門檻延後一日）。高／一般波動與多／空頭是兩種重疊分類，不可相加樣本數。這是技術狀態標籤，不是官方景氣循環或事後高低點。
+A close at or above the 200-day average defines a bull market. A lower close defines a bear market. High volatility starts at the 75th percentile of annualized 20-day volatility over the preceding 756 sessions, with a minimum of 252 observations and a one-day lag. Trend and volatility groups overlap. These labels reflect market prices and do not define economic cycles.
 
-比較從 2020 年初開始；預測日期以固定起點每隔 h 個交易日取樣，新增一天不會重新排列歷史測試日期。每次只用當時成熟的標籤訓練。
+The backtest uses fixed forecast dates spaced one horizon apart from early 2020. Training includes only known outcomes.
 
-穩定候選需同時滿足：整體MAE至少改善1%、95%下界>0、42次整體比較Holm校正p<0.05；多頭、空頭、高波動、一般波動及2024年前／後各至少20次且皆改善；至少5個完整起點年度，且至少2/3年度改善。這些是研究篩選規則，不保證未來；2024年後資料曾在前次研究中檢視，不是全新保留測試集。未達標不等於指標永遠無用。
+Passing requires at least 1% lower overall MAE, a positive lower 95% confidence bound and a Holm-adjusted p-value below 0.05. All six groups (bull, bear, high and normal volatility, before 2024 and from 2024 onward) must improve with at least 20 forecasts each. At least two thirds of five or more full years must improve. These are research criteria. Earlier analysis used some recent observations, so this sample cannot serve as a fresh holdout. Failing the screen does not rule out future usefulness.
 
-| 市場 | 期限 | 樣本外期間／次數 | 整體MAE最低組合（描述性） | 通過全部穩定條件 |
+| Market | Horizon | Test dates / forecasts | Lowest overall MAE | Passed all checks |
 |---|---:|---|---|---|
-| 加拿大 | 5日 | 2020-01-02～2026-12-14 / 349 | 原技術模型（共同樣本） | 無 |
-| 加拿大 | 20日 | 2020-01-02～2026-12-07 / 87 | 技術＋利率 | 無 |
-| 美國 | 5日 | 2020-01-02～2026-12-18 / 350 | 技術＋VIX | 無 |
-| 美國 | 20日 | 2020-01-02～2026-12-04 / 87 | 原技術模型（共同樣本） | 無 |
-| 台灣 | 5日 | 2020-01-02～2026-12-18 / 338 | 原技術模型（共同樣本） | 無 |
-| 台灣 | 20日 | 2020-01-02～2026-12-04 / 84 | 技術＋VIX | 無 |
+| Canada | 5 days | 2020-01-02 to 2026-12-14 / 349 | Technical (matched sample) | None |
+| Canada | 20 days | 2020-01-02 to 2026-12-07 / 87 | Technical + Rates | None |
+| US | 5 days | 2020-01-02 to 2026-12-18 / 350 | Technical + VIX | None |
+| US | 20 days | 2020-01-02 to 2026-12-04 / 87 | Technical (matched sample) | None |
+| Taiwan | 5 days | 2020-01-02 to 2026-12-18 / 338 | Technical (matched sample) | None |
+| Taiwan | 20 days | 2020-01-02 to 2026-12-04 / 84 | Technical + VIX | None |
 
-### 相對原技術模型的 MAE 改善（正值較好）
+### MAE improvement over the technical model
 
-區間以原始連續預測時間軸為單位，同時重抽配對誤差及狀態標籤，避免把不相鄰的空頭時期拼接成連續樣本。小於20次的子群只顯示點估計，不給區間，也不能通過穩定條件。
+Positive values indicate lower errors. The bootstrap resamples paired errors and market labels together along the original timeline to preserve the gaps between separate market episodes. Groups under 20 forecasts have point estimates only and cannot pass the stability screen.
 
-| 市場／期限 | 組合 | 全期 | 多頭 | 空頭 | 高波動 | 一般波動 | 完整年度改善數 | Holm p |
+| Market / horizon | Model | Overall | Bull | Bear | High volatility | Normal volatility | Years improved | Holm p |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| CA 5日 | 技術＋利率 | -4.5% | -1.1% (n=276) | -11.5% (n=73) | -7.2% (n=107) | -2.5% (n=242) | 1/6 | 1.0000 |
-| CA 5日 | 技術＋VIX | -1.2% | -0.2% (n=276) | -3.2% (n=73) | -3.2% (n=107) | +0.2% (n=242) | 2/6 | 1.0000 |
-| CA 5日 | 技術＋匯率 | -2.6% | -0.2% (n=276) | -7.5% (n=73) | -5.1% (n=107) | -0.8% (n=242) | 2/6 | 1.0000 |
-| CA 5日 | 技術＋利率＋VIX | -5.0% | -1.7% (n=276) | -12.0% (n=73) | -9.3% (n=107) | -2.0% (n=242) | 1/6 | 1.0000 |
-| CA 5日 | 技術＋利率＋匯率 | -4.5% | -0.7% (n=276) | -12.2% (n=73) | -8.4% (n=107) | -1.7% (n=242) | 1/6 | 1.0000 |
-| CA 5日 | 技術＋VIX＋匯率 | -2.6% | -1.1% (n=276) | -5.7% (n=73) | -5.2% (n=107) | -0.7% (n=242) | 1/6 | 1.0000 |
-| CA 5日 | 技術＋全部 | -4.9% | -1.4% (n=276) | -12.0% (n=73) | -9.1% (n=107) | -1.8% (n=242) | 1/6 | 1.0000 |
-| CA 20日 | 技術＋利率 | +0.5% | +1.9% (n=71) | -2.7% (n=16) | -5.2% (n=28) | +5.2% (n=59) | 2/6 | 1.0000 |
-| CA 20日 | 技術＋VIX | -1.8% | +2.9% (n=71) | -12.7% (n=16) | -6.9% (n=28) | +2.4% (n=59) | 3/6 | 1.0000 |
-| CA 20日 | 技術＋匯率 | -1.6% | -2.2% (n=71) | -0.4% (n=16) | -1.0% (n=28) | -2.1% (n=59) | 2/6 | 1.0000 |
-| CA 20日 | 技術＋利率＋VIX | -0.3% | +0.9% (n=71) | -3.0% (n=16) | -2.8% (n=28) | +1.9% (n=59) | 2/6 | 1.0000 |
-| CA 20日 | 技術＋利率＋匯率 | -3.8% | +2.1% (n=71) | -17.4% (n=16) | -13.2% (n=28) | +4.0% (n=59) | 2/6 | 1.0000 |
-| CA 20日 | 技術＋VIX＋匯率 | -1.8% | +1.5% (n=71) | -9.4% (n=16) | -4.3% (n=28) | +0.3% (n=59) | 3/6 | 1.0000 |
-| CA 20日 | 技術＋全部 | -3.5% | +2.1% (n=71) | -16.0% (n=16) | -12.0% (n=28) | +3.7% (n=59) | 2/6 | 1.0000 |
-| US 5日 | 技術＋利率 | -0.2% | -0.6% (n=276) | +0.6% (n=74) | +1.3% (n=88) | -1.3% (n=262) | 4/6 | 1.0000 |
-| US 5日 | 技術＋VIX | +0.5% | -0.6% (n=276) | +2.7% (n=74) | +2.4% (n=88) | -0.9% (n=262) | 3/6 | 1.0000 |
-| US 5日 | 技術＋匯率 | -0.1% | -0.3% (n=276) | +0.3% (n=74) | +0.5% (n=88) | -0.5% (n=262) | 4/6 | 1.0000 |
-| US 5日 | 技術＋利率＋VIX | -1.0% | -1.6% (n=276) | +0.1% (n=74) | +1.3% (n=88) | -2.8% (n=262) | 2/6 | 1.0000 |
-| US 5日 | 技術＋利率＋匯率 | +0.1% | +0.3% (n=276) | -0.3% (n=74) | +0.9% (n=88) | -0.5% (n=262) | 4/6 | 1.0000 |
-| US 5日 | 技術＋VIX＋匯率 | +0.4% | -1.1% (n=276) | +3.0% (n=74) | +2.5% (n=88) | -1.2% (n=262) | 3/6 | 1.0000 |
-| US 5日 | 技術＋全部 | -1.0% | -1.4% (n=276) | -0.2% (n=74) | +0.8% (n=88) | -2.3% (n=262) | 3/6 | 1.0000 |
-| US 20日 | 技術＋利率 | -0.8% | +2.3% (n=68) | -7.2% (n=19) | -8.3% (n=22) | +2.3% (n=65) | 3/6 | 1.0000 |
-| US 20日 | 技術＋VIX | -2.1% | +2.3% (n=68) | -11.2% (n=19) | -10.1% (n=22) | +1.1% (n=65) | 3/6 | 1.0000 |
-| US 20日 | 技術＋匯率 | -1.3% | -0.0% (n=68) | -3.8% (n=19) | -0.6% (n=22) | -1.5% (n=65) | 2/6 | 1.0000 |
-| US 20日 | 技術＋利率＋VIX | -2.6% | -0.8% (n=68) | -6.3% (n=19) | -9.0% (n=22) | +0.0% (n=65) | 2/6 | 1.0000 |
-| US 20日 | 技術＋利率＋匯率 | -0.6% | +3.0% (n=68) | -8.3% (n=19) | -7.2% (n=22) | +2.1% (n=65) | 3/6 | 1.0000 |
-| US 20日 | 技術＋VIX＋匯率 | -2.9% | +1.6% (n=68) | -12.4% (n=19) | -9.6% (n=22) | -0.2% (n=65) | 3/6 | 1.0000 |
-| US 20日 | 技術＋全部 | -2.8% | -0.3% (n=68) | -7.8% (n=19) | -9.5% (n=22) | -0.0% (n=65) | 3/6 | 1.0000 |
-| TW 5日 | 技術＋利率 | -2.5% | -2.6% (n=262) | -2.3% (n=76) | -2.1% (n=134) | -2.9% (n=204) | 2/6 | 1.0000 |
-| TW 5日 | 技術＋VIX | -0.6% | -0.6% (n=262) | -0.7% (n=76) | -1.2% (n=134) | -0.1% (n=204) | 2/6 | 1.0000 |
-| TW 5日 | 技術＋匯率 | -0.1% | +0.1% (n=262) | -0.5% (n=76) | -0.9% (n=134) | +0.6% (n=204) | 2/6 | 1.0000 |
-| TW 5日 | 技術＋利率＋VIX | -2.6% | -2.6% (n=262) | -2.6% (n=76) | -3.1% (n=134) | -2.1% (n=204) | 2/6 | 1.0000 |
-| TW 5日 | 技術＋利率＋匯率 | -1.7% | -0.7% (n=262) | -4.0% (n=76) | -2.6% (n=134) | -0.9% (n=204) | 1/6 | 1.0000 |
-| TW 5日 | 技術＋VIX＋匯率 | -0.3% | -0.1% (n=262) | -0.9% (n=76) | -1.9% (n=134) | +1.1% (n=204) | 2/6 | 1.0000 |
-| TW 5日 | 技術＋全部 | -2.3% | -1.5% (n=262) | -4.2% (n=76) | -3.7% (n=134) | -1.1% (n=204) | 1/6 | 1.0000 |
-| TW 20日 | 技術＋利率 | -5.0% | -5.7% (n=66) | -3.4% (n=18) | -7.2% (n=33) | -3.3% (n=51) | 2/6 | 1.0000 |
-| TW 20日 | 技術＋VIX | +0.2% | -0.2% (n=66) | +1.2% (n=18) | +0.9% (n=33) | -0.3% (n=51) | 2/6 | 1.0000 |
-| TW 20日 | 技術＋匯率 | -0.3% | -1.4% (n=66) | +2.4% (n=18) | -0.7% (n=33) | -0.1% (n=51) | 1/6 | 1.0000 |
-| TW 20日 | 技術＋利率＋VIX | -5.2% | -6.0% (n=66) | -3.4% (n=18) | -7.3% (n=33) | -3.5% (n=51) | 2/6 | 1.0000 |
-| TW 20日 | 技術＋利率＋匯率 | -2.1% | -3.7% (n=66) | +1.6% (n=18) | -4.1% (n=33) | -0.6% (n=51) | 3/6 | 1.0000 |
-| TW 20日 | 技術＋VIX＋匯率 | -0.3% | -2.0% (n=66) | +3.8% (n=18) | -0.3% (n=33) | -0.3% (n=51) | 1/6 | 1.0000 |
-| TW 20日 | 技術＋全部 | -3.6% | -4.7% (n=66) | -1.0% (n=18) | -5.1% (n=33) | -2.4% (n=51) | 3/6 | 1.0000 |
+| CA 5 days | Technical + Rates | -4.5% | -1.1% (n=276) | -11.5% (n=73) | -7.2% (n=107) | -2.5% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + VIX | -1.2% | -0.2% (n=276) | -3.2% (n=73) | -3.2% (n=107) | +0.2% (n=242) | 2/6 | 1.0000 |
+| CA 5 days | Technical + FX | -2.6% | -0.2% (n=276) | -7.5% (n=73) | -5.1% (n=107) | -0.8% (n=242) | 2/6 | 1.0000 |
+| CA 5 days | Technical + Rates + VIX | -5.0% | -1.7% (n=276) | -12.0% (n=73) | -9.3% (n=107) | -2.0% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + Rates + FX | -4.5% | -0.7% (n=276) | -12.2% (n=73) | -8.4% (n=107) | -1.7% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + VIX + FX | -2.6% | -1.1% (n=276) | -5.7% (n=73) | -5.2% (n=107) | -0.7% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + All | -4.9% | -1.4% (n=276) | -12.0% (n=73) | -9.1% (n=107) | -1.8% (n=242) | 1/6 | 1.0000 |
+| CA 20 days | Technical + Rates | +0.5% | +1.9% (n=71) | -2.7% (n=16) | -5.2% (n=28) | +5.2% (n=59) | 2/6 | 1.0000 |
+| CA 20 days | Technical + VIX | -1.8% | +2.9% (n=71) | -12.7% (n=16) | -6.9% (n=28) | +2.4% (n=59) | 3/6 | 1.0000 |
+| CA 20 days | Technical + FX | -1.6% | -2.2% (n=71) | -0.4% (n=16) | -1.0% (n=28) | -2.1% (n=59) | 2/6 | 1.0000 |
+| CA 20 days | Technical + Rates + VIX | -0.3% | +0.9% (n=71) | -3.0% (n=16) | -2.8% (n=28) | +1.9% (n=59) | 2/6 | 1.0000 |
+| CA 20 days | Technical + Rates + FX | -3.8% | +2.1% (n=71) | -17.4% (n=16) | -13.2% (n=28) | +4.0% (n=59) | 2/6 | 1.0000 |
+| CA 20 days | Technical + VIX + FX | -1.8% | +1.5% (n=71) | -9.4% (n=16) | -4.3% (n=28) | +0.3% (n=59) | 3/6 | 1.0000 |
+| CA 20 days | Technical + All | -3.5% | +2.1% (n=71) | -16.0% (n=16) | -12.0% (n=28) | +3.7% (n=59) | 2/6 | 1.0000 |
+| US 5 days | Technical + Rates | -0.2% | -0.6% (n=276) | +0.6% (n=74) | +1.3% (n=88) | -1.3% (n=262) | 4/6 | 1.0000 |
+| US 5 days | Technical + VIX | +0.5% | -0.6% (n=276) | +2.7% (n=74) | +2.4% (n=88) | -0.9% (n=262) | 3/6 | 1.0000 |
+| US 5 days | Technical + FX | -0.1% | -0.3% (n=276) | +0.3% (n=74) | +0.5% (n=88) | -0.5% (n=262) | 4/6 | 1.0000 |
+| US 5 days | Technical + Rates + VIX | -1.0% | -1.6% (n=276) | +0.1% (n=74) | +1.3% (n=88) | -2.8% (n=262) | 2/6 | 1.0000 |
+| US 5 days | Technical + Rates + FX | +0.1% | +0.3% (n=276) | -0.3% (n=74) | +0.9% (n=88) | -0.5% (n=262) | 4/6 | 1.0000 |
+| US 5 days | Technical + VIX + FX | +0.4% | -1.1% (n=276) | +3.0% (n=74) | +2.5% (n=88) | -1.2% (n=262) | 3/6 | 1.0000 |
+| US 5 days | Technical + All | -1.0% | -1.4% (n=276) | -0.2% (n=74) | +0.8% (n=88) | -2.3% (n=262) | 3/6 | 1.0000 |
+| US 20 days | Technical + Rates | -0.8% | +2.3% (n=68) | -7.2% (n=19) | -8.3% (n=22) | +2.3% (n=65) | 3/6 | 1.0000 |
+| US 20 days | Technical + VIX | -2.1% | +2.3% (n=68) | -11.2% (n=19) | -10.1% (n=22) | +1.1% (n=65) | 3/6 | 1.0000 |
+| US 20 days | Technical + FX | -1.3% | -0.0% (n=68) | -3.8% (n=19) | -0.6% (n=22) | -1.5% (n=65) | 2/6 | 1.0000 |
+| US 20 days | Technical + Rates + VIX | -2.6% | -0.8% (n=68) | -6.3% (n=19) | -9.0% (n=22) | +0.0% (n=65) | 2/6 | 1.0000 |
+| US 20 days | Technical + Rates + FX | -0.6% | +3.0% (n=68) | -8.3% (n=19) | -7.2% (n=22) | +2.1% (n=65) | 3/6 | 1.0000 |
+| US 20 days | Technical + VIX + FX | -2.9% | +1.6% (n=68) | -12.4% (n=19) | -9.6% (n=22) | -0.2% (n=65) | 3/6 | 1.0000 |
+| US 20 days | Technical + All | -2.8% | -0.3% (n=68) | -7.8% (n=19) | -9.5% (n=22) | -0.0% (n=65) | 3/6 | 1.0000 |
+| TW 5 days | Technical + Rates | -2.5% | -2.6% (n=262) | -2.3% (n=76) | -2.1% (n=134) | -2.9% (n=204) | 2/6 | 1.0000 |
+| TW 5 days | Technical + VIX | -0.6% | -0.6% (n=262) | -0.7% (n=76) | -1.2% (n=134) | -0.1% (n=204) | 2/6 | 1.0000 |
+| TW 5 days | Technical + FX | -0.1% | +0.1% (n=262) | -0.5% (n=76) | -0.9% (n=134) | +0.6% (n=204) | 2/6 | 1.0000 |
+| TW 5 days | Technical + Rates + VIX | -2.6% | -2.6% (n=262) | -2.6% (n=76) | -3.1% (n=134) | -2.1% (n=204) | 2/6 | 1.0000 |
+| TW 5 days | Technical + Rates + FX | -1.7% | -0.7% (n=262) | -4.0% (n=76) | -2.6% (n=134) | -0.9% (n=204) | 1/6 | 1.0000 |
+| TW 5 days | Technical + VIX + FX | -0.3% | -0.1% (n=262) | -0.9% (n=76) | -1.9% (n=134) | +1.1% (n=204) | 2/6 | 1.0000 |
+| TW 5 days | Technical + All | -2.3% | -1.5% (n=262) | -4.2% (n=76) | -3.7% (n=134) | -1.1% (n=204) | 1/6 | 1.0000 |
+| TW 20 days | Technical + Rates | -5.0% | -5.7% (n=66) | -3.4% (n=18) | -7.2% (n=33) | -3.3% (n=51) | 2/6 | 1.0000 |
+| TW 20 days | Technical + VIX | +0.2% | -0.2% (n=66) | +1.2% (n=18) | +0.9% (n=33) | -0.3% (n=51) | 2/6 | 1.0000 |
+| TW 20 days | Technical + FX | -0.3% | -1.4% (n=66) | +2.4% (n=18) | -0.7% (n=33) | -0.1% (n=51) | 1/6 | 1.0000 |
+| TW 20 days | Technical + Rates + VIX | -5.2% | -6.0% (n=66) | -3.4% (n=18) | -7.3% (n=33) | -3.5% (n=51) | 2/6 | 1.0000 |
+| TW 20 days | Technical + Rates + FX | -2.1% | -3.7% (n=66) | +1.6% (n=18) | -4.1% (n=33) | -0.6% (n=51) | 3/6 | 1.0000 |
+| TW 20 days | Technical + VIX + FX | -0.3% | -2.0% (n=66) | +3.8% (n=18) | -0.3% (n=33) | -0.3% (n=51) | 1/6 | 1.0000 |
+| TW 20 days | Technical + All | -3.6% | -4.7% (n=66) | -1.0% (n=18) | -5.1% (n=33) | -2.4% (n=51) | 3/6 | 1.0000 |
 
-### 分年度檢查
+### Annual comparison
 
-年度按預測起點歸屬，目標可跨年；未完成年度仍顯示，但不納入年度勝率。年度不足8次不納入穩定篩選；年度／狀態的CI與詳細MAE、RMSE、方向準確率保存於JSON。
+Years refer to forecast start dates. Targets can fall in the following year. Partial years are excluded from win rates. Stability checks exclude years with fewer than eight forecasts. The JSON includes annual and regime intervals, MAE, RMSE and directional accuracy.
 
-#### CA · 5日
+#### CA · 5 days
 
-| 組合 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026（未完整） |
+| Model | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (partial) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 技術＋利率 | -13.3% | -2.5% | -8.0% | -3.0% | -2.4% | +6.8% | -1.7% |
-| 技術＋VIX | -4.5% | -0.4% | +0.0% | -0.1% | -2.9% | +1.1% | +0.4% |
-| 技術＋匯率 | -10.0% | +0.3% | -1.7% | -1.7% | +3.2% | -2.4% | +0.1% |
-| 技術＋利率＋VIX | -12.3% | -4.8% | -9.3% | -1.8% | -6.8% | +5.3% | -0.6% |
-| 技術＋利率＋匯率 | -12.5% | -0.8% | -13.5% | -4.3% | -1.1% | +10.6% | -1.5% |
-| 技術＋VIX＋匯率 | -6.8% | -2.3% | -3.7% | +0.1% | -0.5% | -2.0% | +0.0% |
-| 技術＋全部 | -11.4% | -1.9% | -14.4% | -3.4% | -5.1% | +9.8% | -1.2% |
+| Technical + Rates | -13.3% | -2.5% | -8.0% | -3.0% | -2.4% | +6.8% | -1.7% |
+| Technical + VIX | -4.5% | -0.4% | +0.0% | -0.1% | -2.9% | +1.1% | +0.4% |
+| Technical + FX | -10.0% | +0.3% | -1.7% | -1.7% | +3.2% | -2.4% | +0.1% |
+| Technical + Rates + VIX | -12.3% | -4.8% | -9.3% | -1.8% | -6.8% | +5.3% | -0.6% |
+| Technical + Rates + FX | -12.5% | -0.8% | -13.5% | -4.3% | -1.1% | +10.6% | -1.5% |
+| Technical + VIX + FX | -6.8% | -2.3% | -3.7% | +0.1% | -0.5% | -2.0% | +0.0% |
+| Technical + All | -11.4% | -1.9% | -14.4% | -3.4% | -5.1% | +9.8% | -1.2% |
 
-#### CA · 20日
+#### CA · 20 days
 
-| 組合 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026（未完整） |
+| Model | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (partial) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 技術＋利率 | -2.5% | +34.4% | -3.5% | -34.5% | -9.9% | +17.7% | -6.4% |
-| 技術＋VIX | -17.2% | +11.8% | -3.7% | -2.1% | +4.9% | +8.3% | -2.9% |
-| 技術＋匯率 | -2.2% | -1.0% | +1.4% | +1.3% | -3.1% | -1.0% | -6.8% |
-| 技術＋利率＋VIX | -2.9% | +27.2% | -8.2% | -31.6% | -10.6% | +17.8% | -1.3% |
-| 技術＋利率＋匯率 | -23.5% | +33.0% | -8.3% | -34.7% | -8.3% | +26.2% | -7.4% |
-| 技術＋VIX＋匯率 | -15.2% | +0.8% | -0.3% | -0.8% | +6.4% | +10.6% | -5.0% |
-| 技術＋全部 | -23.3% | +28.2% | -11.8% | -31.1% | -11.6% | +34.8% | -7.2% |
+| Technical + Rates | -2.5% | +34.4% | -3.5% | -34.5% | -9.9% | +17.7% | -6.4% |
+| Technical + VIX | -17.2% | +11.8% | -3.7% | -2.1% | +4.9% | +8.3% | -2.9% |
+| Technical + FX | -2.2% | -1.0% | +1.4% | +1.3% | -3.1% | -1.0% | -6.8% |
+| Technical + Rates + VIX | -2.9% | +27.2% | -8.2% | -31.6% | -10.6% | +17.8% | -1.3% |
+| Technical + Rates + FX | -23.5% | +33.0% | -8.3% | -34.7% | -8.3% | +26.2% | -7.4% |
+| Technical + VIX + FX | -15.2% | +0.8% | -0.3% | -0.8% | +6.4% | +10.6% | -5.0% |
+| Technical + All | -23.3% | +28.2% | -11.8% | -31.1% | -11.6% | +34.8% | -7.2% |
 
-#### US · 5日
+#### US · 5 days
 
-| 組合 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026（未完整） |
+| Model | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (partial) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 技術＋利率 | -2.7% | +3.7% | +2.9% | -6.5% | +0.7% | +2.3% | -1.3% |
-| 技術＋VIX | +4.2% | -3.4% | -0.7% | +0.6% | -1.7% | +1.0% | -0.3% |
-| 技術＋匯率 | +1.1% | +0.2% | -2.1% | +0.4% | -0.1% | +0.6% | -0.4% |
-| 技術＋利率＋VIX | -1.7% | -1.8% | +3.2% | -8.2% | -2.5% | +1.7% | -1.8% |
-| 技術＋利率＋匯率 | -0.9% | +5.9% | +1.3% | -6.9% | +1.1% | +2.9% | -2.0% |
-| 技術＋VIX＋匯率 | +4.7% | -1.2% | -2.7% | +0.3% | -1.6% | +1.0% | -0.6% |
-| 技術＋全部 | -1.1% | +3.0% | +0.9% | -8.5% | -2.5% | +2.9% | -3.0% |
+| Technical + Rates | -2.7% | +3.7% | +2.9% | -6.5% | +0.7% | +2.3% | -1.3% |
+| Technical + VIX | +4.2% | -3.4% | -0.7% | +0.6% | -1.7% | +1.0% | -0.3% |
+| Technical + FX | +1.1% | +0.2% | -2.1% | +0.4% | -0.1% | +0.6% | -0.4% |
+| Technical + Rates + VIX | -1.7% | -1.8% | +3.2% | -8.2% | -2.5% | +1.7% | -1.8% |
+| Technical + Rates + FX | -0.9% | +5.9% | +1.3% | -6.9% | +1.1% | +2.9% | -2.0% |
+| Technical + VIX + FX | +4.7% | -1.2% | -2.7% | +0.3% | -1.6% | +1.0% | -0.6% |
+| Technical + All | -1.1% | +3.0% | +0.9% | -8.5% | -2.5% | +2.9% | -3.0% |
 
-#### US · 20日
+#### US · 20 days
 
-| 組合 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026（未完整） |
+| Model | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (partial) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 技術＋利率 | -9.7% | +26.5% | -2.3% | -15.6% | +2.5% | +8.2% | -8.2% |
-| 技術＋VIX | -14.6% | +4.3% | -1.9% | -0.4% | +0.2% | +1.3% | +0.0% |
-| 技術＋匯率 | -0.7% | -4.1% | -2.5% | -2.6% | +0.3% | +3.1% | -0.6% |
-| 技術＋利率＋VIX | -10.2% | +15.9% | -2.3% | -15.6% | -2.0% | +8.3% | -7.5% |
-| 技術＋利率＋匯率 | -5.4% | +23.7% | -5.2% | -16.8% | +3.3% | +12.1% | -7.1% |
-| 技術＋VIX＋匯率 | -12.5% | +0.0% | -4.6% | -1.5% | +0.6% | +2.8% | -0.5% |
-| 技術＋全部 | -10.5% | +15.9% | -5.0% | -17.1% | +0.3% | +12.7% | -7.9% |
+| Technical + Rates | -9.7% | +26.5% | -2.3% | -15.6% | +2.5% | +8.2% | -8.2% |
+| Technical + VIX | -14.6% | +4.3% | -1.9% | -0.4% | +0.2% | +1.3% | +0.0% |
+| Technical + FX | -0.7% | -4.1% | -2.5% | -2.6% | +0.3% | +3.1% | -0.6% |
+| Technical + Rates + VIX | -10.2% | +15.9% | -2.3% | -15.6% | -2.0% | +8.3% | -7.5% |
+| Technical + Rates + FX | -5.4% | +23.7% | -5.2% | -16.8% | +3.3% | +12.1% | -7.1% |
+| Technical + VIX + FX | -12.5% | +0.0% | -4.6% | -1.5% | +0.6% | +2.8% | -0.5% |
+| Technical + All | -10.5% | +15.9% | -5.0% | -17.1% | +0.3% | +12.7% | -7.9% |
 
-#### TW · 5日
+#### TW · 5 days
 
-| 組合 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026（未完整） |
+| Model | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (partial) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 技術＋利率 | -7.9% | -3.6% | +0.6% | -11.1% | -3.3% | +0.9% | +0.7% |
-| 技術＋VIX | -2.1% | +0.5% | -0.8% | +1.1% | -2.0% | -0.7% | -0.0% |
-| 技術＋匯率 | -1.0% | +3.6% | -2.6% | -0.9% | +0.2% | -0.5% | +0.5% |
-| 技術＋利率＋VIX | -5.8% | -3.1% | +0.2% | -10.0% | -6.4% | +1.0% | +0.6% |
-| 技術＋利率＋匯率 | -4.3% | -0.3% | -3.3% | -8.6% | -0.3% | +0.5% | +0.5% |
-| 技術＋VIX＋匯率 | +0.5% | +3.9% | -2.9% | -0.8% | -2.4% | -1.5% | +0.4% |
-| 技術＋全部 | -3.5% | -0.4% | -3.2% | -10.1% | -3.9% | +0.2% | +0.3% |
+| Technical + Rates | -7.9% | -3.6% | +0.6% | -11.1% | -3.3% | +0.9% | +0.7% |
+| Technical + VIX | -2.1% | +0.5% | -0.8% | +1.1% | -2.0% | -0.7% | -0.0% |
+| Technical + FX | -1.0% | +3.6% | -2.6% | -0.9% | +0.2% | -0.5% | +0.5% |
+| Technical + Rates + VIX | -5.8% | -3.1% | +0.2% | -10.0% | -6.4% | +1.0% | +0.6% |
+| Technical + Rates + FX | -4.3% | -0.3% | -3.3% | -8.6% | -0.3% | +0.5% | +0.5% |
+| Technical + VIX + FX | +0.5% | +3.9% | -2.9% | -0.8% | -2.4% | -1.5% | +0.4% |
+| Technical + All | -3.5% | -0.4% | -3.2% | -10.1% | -3.9% | +0.2% | +0.3% |
 
-#### TW · 20日
+#### TW · 20 days
 
-| 組合 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026（未完整） |
+| Model | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (partial) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 技術＋利率 | -11.1% | -28.9% | +17.1% | -32.9% | -9.5% | +8.1% | -4.5% |
-| 技術＋VIX | +3.4% | -4.3% | -1.0% | -0.7% | -3.4% | +1.1% | +1.8% |
-| 技術＋匯率 | +3.9% | -1.1% | -0.9% | -5.2% | -1.2% | -4.0% | +2.1% |
-| 技術＋利率＋VIX | -7.6% | -35.4% | +16.3% | -31.8% | -16.6% | +11.3% | -4.0% |
-| 技術＋利率＋匯率 | +3.0% | -55.8% | +14.5% | -26.2% | -1.5% | +4.8% | -1.8% |
-| 技術＋VIX＋匯率 | +5.6% | -6.6% | -1.4% | -4.2% | -5.3% | -2.3% | +3.9% |
-| 技術＋全部 | +1.3% | -42.5% | +12.4% | -33.1% | -7.9% | +5.9% | -1.9% |
+| Technical + Rates | -11.1% | -28.9% | +17.1% | -32.9% | -9.5% | +8.1% | -4.5% |
+| Technical + VIX | +3.4% | -4.3% | -1.0% | -0.7% | -3.4% | +1.1% | +1.8% |
+| Technical + FX | +3.9% | -1.1% | -0.9% | -5.2% | -1.2% | -4.0% | +2.1% |
+| Technical + Rates + VIX | -7.6% | -35.4% | +16.3% | -31.8% | -16.6% | +11.3% | -4.0% |
+| Technical + Rates + FX | +3.0% | -55.8% | +14.5% | -26.2% | -1.5% | +4.8% | -1.8% |
+| Technical + VIX + FX | +5.6% | -6.6% | -1.4% | -4.2% | -5.3% | -2.3% | +3.9% |
+| Technical + All | +1.3% | -42.5% | +12.4% | -33.1% | -7.9% | +5.9% | -1.9% |
 
-[時序驗證方法](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html)；[NBER 景氣日期採事後判定](https://www.nber.org/research/business-cycle-dating)，因此本模型使用當時已知價格作狀態分類。
+The model uses information available at the forecast date for [time series validation](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html). Market conditions use observed prices because the [NBER dates economic cycles retrospectively](https://www.nber.org/research/business-cycle-dating).
 
-## 三地大盤 PCA
+## Principal component analysis
 
-以 2023-09-08 至 2026-12-18 的 756 個共同日期之標準化對數報酬分析。PC1／PC2／PC3 解釋變異比例為 58.9% / 32.3% / 8.9%。
+Standardized daily log returns cover 756 shared dates from 2023-09-08 to 2026-12-18. PC1, PC2 and PC3 respectively explain 58.9% / 32.3% / 8.9% of the variance.
 
-| 主成分 | 加拿大權重 | 美國權重 | 台灣權重 |
+| Component | Canada | US | Taiwan |
 |---|---:|---:|---:|
 | PC1 | +0.688 | +0.695 | +0.207 |
 | PC2 | -0.183 | -0.110 | +0.977 |
 | PC3 | -0.702 | +0.710 | -0.052 |
 
-權重是統計主成分係數，並非成分股持股比例。PCA 只描述共變動，不證明因果。同一日期的台股比北美先收盤，相關矩陣不代表同步交易資訊；跨市場 PCA 未被用作預測特徵。
+Component weights measure relationships between returns. They do not represent stock holdings or imply causation. Taiwan closes before North America, so same-day returns reflect different information. The forecasting models exclude cross-market PCA.
 
-## 方法與限制
+## Methods and limitations
 
-KD 使用台灣遞迴式 (9,3,3)，K、D 初始值皆 50；K 超過 80 是高檔動能，不能單獨推出即將下跌。RSI(14) 與 ATR(14) 採 Wilder 平滑。模型為 StandardScaler → PCA(90% 變異) → Ridge(alpha=10)，每次僅在歷史訓練集擬合，訓練標籤結束日嚴格早於預測起點。
+The stochastic oscillator uses recursive smoothing (9, 3, 3) with initial K and D of 50. K above 80 indicates strong momentum. RSI and ATR use 14 periods and Wilder smoothing. Each model standardizes features, retains 90% of variance through PCA and applies ridge regression with alpha = 10. Every training outcome predates the forecast.
 
-模型自 2020 年初開始評估，發布前要求實際樣本外跨度至少五年，每隔 h 日預測 h 日報酬，因此評估區間不重疊。指數成交量品質因供應商而異，不用於模型。未加入新聞、成分股權重、交易成本或可成交策略績效；本報告為研究用途，不構成買賣建議。
+Backtests start in 2020 and span at least five years. Forecasts are spaced one horizon apart. The models exclude volume, news, index holdings and trading costs. This report is for research only and does not provide investment advice.
 
-## 來源
+## Sources
 
-- [S&P/TSX 綜合指數 · Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPTSE/history/)
+- [S&P/TSX Composite · Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPTSE/history/)
 - [S&P 500 · Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC/history/)
-- [台灣加權指數 · Yahoo Finance](https://finance.yahoo.com/quote/%5ETWII/history/)
-- [Nasdaq 綜合指數 · Yahoo Finance](https://finance.yahoo.com/quote/%5EIXIC/history/)
-- [S&P/TSX 指數介紹](https://www.spglobal.com/spdji/en/indices/equity/sp-tsx-composite-index/)
-- [臺灣證券交易所指數系列](https://www.twse.com.tw/zh/indices/indices/series.html)
-- [scikit-learn 時序切分](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html)
+- [Taiwan Weighted Index · Yahoo Finance](https://finance.yahoo.com/quote/%5ETWII/history/)
+- [Nasdaq Composite · Yahoo Finance](https://finance.yahoo.com/quote/%5EIXIC/history/)
+- [S&P/TSX Composite](https://www.spglobal.com/spdji/en/indices/equity/sp-tsx-composite-index/)
+- [Taiwan Stock Exchange indices](https://www.twse.com.tw/zh/indices/indices/series.html)
+- [Time series splits in scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html)

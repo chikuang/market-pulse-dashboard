@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-21T16:14:10.516383+00:00",
+  "generated_at_utc": "2026-12-21T16:26:45.409800+00:00",
   "manifest": {
     "provider": "Yahoo Finance chart endpoint (unofficial)",
-    "fetched_at_utc": "2026-12-21T16:13:37.412559+00:00",
+    "fetched_at_utc": "2026-12-21T16:26:11.917665+00:00",
     "requested_as_of": null,
     "price_basis": "Unadjusted price indices; excludes dividends and FX conversion",
     "markets": {
       "CA": {
         "symbol": "^GSPTSE",
-        "name": "S&P/TSX 綜合指數",
-        "region": "加拿大",
+        "name": "S&P/TSX Composite",
+        "region": "Canada",
         "currency": "CAD",
         "timezone": "America/Toronto",
         "close": "16:00",
@@ -19,14 +19,14 @@
         "rows": 2753,
         "first_date": "2016-01-04",
         "last_date": "2026-12-18",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797869617&interval=1d&events=history",
-        "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797870371&interval=1d&events=history",
+        "cutoff_utc": "2026-12-21T16:26:11.917665+00:00",
         "missing_ohlc_rows_dropped": 0
       },
       "US": {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "region": "美國",
+        "region": "US",
         "currency": "USD",
         "timezone": "America/New_York",
         "close": "16:00",
@@ -36,14 +36,14 @@
         "rows": 2757,
         "first_date": "2016-01-04",
         "last_date": "2026-12-18",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797869617&interval=1d&events=history",
-        "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797870371&interval=1d&events=history",
+        "cutoff_utc": "2026-12-21T16:26:11.917665+00:00",
         "missing_ohlc_rows_dropped": 0
       },
       "TW": {
         "symbol": "^TWII",
-        "name": "台灣加權指數",
-        "region": "台灣",
+        "name": "Taiwan Weighted Index",
+        "region": "Taiwan",
         "currency": "TWD",
         "timezone": "Asia/Taipei",
         "close": "13:30",
@@ -53,14 +53,14 @@
         "rows": 2662,
         "first_date": "2016-01-04",
         "last_date": "2026-12-18",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797869617&interval=1d&events=history",
-        "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797870371&interval=1d&events=history",
+        "cutoff_utc": "2026-12-21T16:26:11.917665+00:00",
         "missing_ohlc_rows_dropped": 9
       },
       "NASDAQ": {
         "symbol": "^IXIC",
-        "name": "Nasdaq 綜合指數",
-        "region": "美國・比較",
+        "name": "Nasdaq Composite",
+        "region": "US comparison",
         "currency": "USD",
         "timezone": "America/New_York",
         "close": "16:00",
@@ -70,8 +70,8 @@
         "rows": 2757,
         "first_date": "2016-01-04",
         "last_date": "2026-12-18",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797869617&interval=1d&events=history",
-        "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797870371&interval=1d&events=history",
+        "cutoff_utc": "2026-12-21T16:26:11.917665+00:00",
         "missing_ohlc_rows_dropped": 0
       }
     },
@@ -169,8 +169,8 @@
   "markets": {
     "CA": {
       "symbol": "^GSPTSE",
-      "name": "S&P/TSX 綜合指數",
-      "region": "加拿大",
+      "name": "S&P/TSX Composite",
+      "region": "Canada",
       "currency": "CAD",
       "timezone": "America/Toronto",
       "close": "16:00",
@@ -193,7 +193,7 @@
         "atr_pct": 0.013045421665857634,
         "calendar_age_days": 3,
         "stale": false,
-        "trend": "長短期均線之下"
+        "trend": "Below both moving averages"
       },
       "forecasts": [
         {
@@ -28999,7 +28999,7 @@
           "coverage_years": 6.948807983736832,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -29041,7 +29041,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -29109,7 +29109,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -29171,7 +29171,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -29234,7 +29234,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -29305,7 +29305,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -29377,7 +29377,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -29443,7 +29443,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
@@ -39362,7 +39362,7 @@
           "coverage_years": 6.929642634687912,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -39404,7 +39404,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -39472,7 +39472,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -39534,7 +39534,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -39597,7 +39597,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -39668,7 +39668,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -39740,7 +39740,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -39806,7 +39806,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
@@ -49337,7 +49337,7 @@
     "US": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "region": "美國",
+      "region": "US",
       "currency": "USD",
       "timezone": "America/New_York",
       "close": "16:00",
@@ -49360,7 +49360,7 @@
         "atr_pct": 0.01854448276932653,
         "calendar_age_days": 3,
         "stale": false,
-        "trend": "長短期趨勢分歧"
+        "trend": "Mixed short- and long-term trends"
       },
       "forecasts": [
         {
@@ -78174,7 +78174,7 @@
           "coverage_years": 6.959759611764786,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -78216,7 +78216,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -78284,7 +78284,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -78346,7 +78346,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -78409,7 +78409,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -78480,7 +78480,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -78552,7 +78552,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -78618,7 +78618,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
@@ -88560,7 +88560,7 @@
           "coverage_years": 6.921428913666947,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -88602,7 +88602,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -88670,7 +88670,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -88732,7 +88732,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -88795,7 +88795,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -88866,7 +88866,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -88938,7 +88938,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -89004,7 +89004,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
@@ -98550,8 +98550,8 @@
     },
     "TW": {
       "symbol": "^TWII",
-      "name": "台灣加權指數",
-      "region": "台灣",
+      "name": "Taiwan Weighted Index",
+      "region": "Taiwan",
       "currency": "TWD",
       "timezone": "Asia/Taipei",
       "close": "13:30",
@@ -98574,7 +98574,7 @@
         "atr_pct": 0.03968589589340677,
         "calendar_age_days": 4,
         "stale": false,
-        "trend": "長短期均線之下"
+        "trend": "Below both moving averages"
       },
       "forecasts": [
         {
@@ -127268,7 +127268,7 @@
           "coverage_years": 6.959759611764786,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -127310,7 +127310,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -127378,7 +127378,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -127440,7 +127440,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -127503,7 +127503,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -127574,7 +127574,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -127646,7 +127646,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -127712,7 +127712,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
@@ -137378,7 +137378,7 @@
           "coverage_years": 6.921428913666947,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -137420,7 +137420,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -137488,7 +137488,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -137550,7 +137550,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -137613,7 +137613,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -137684,7 +137684,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -137756,7 +137756,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -137822,7 +137822,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
@@ -147107,8 +147107,8 @@
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "name": "Nasdaq 綜合指數",
-      "region": "美國・比較",
+      "name": "Nasdaq Composite",
+      "region": "US comparison",
       "currency": "USD",
       "timezone": "America/New_York",
       "close": "16:00",
@@ -147131,7 +147131,7 @@
         "atr_pct": 0.024341853304518383,
         "calendar_age_days": 3,
         "stale": false,
-        "trend": "長短期趨勢分歧"
+        "trend": "Mixed short- and long-term trends"
       },
       "forecasts": [
         {
@@ -175945,7 +175945,7 @@
           "coverage_years": 6.959759611764786,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -175987,7 +175987,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -176055,7 +176055,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -176117,7 +176117,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -176180,7 +176180,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -176251,7 +176251,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -176323,7 +176323,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -176389,7 +176389,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
@@ -186331,7 +186331,7 @@
           "coverage_years": 6.921428913666947,
           "variants": {
             "technical": {
-              "name": "原技術模型（共同樣本）",
+              "name": "Technical (matched sample)",
               "features": [
                 "return_1",
                 "return_5",
@@ -186373,7 +186373,7 @@
               }
             },
             "rates": {
-              "name": "技術＋利率",
+              "name": "Technical + Rates",
               "features": [
                 "return_1",
                 "return_5",
@@ -186441,7 +186441,7 @@
               }
             },
             "vix": {
-              "name": "技術＋VIX",
+              "name": "Technical + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -186503,7 +186503,7 @@
               }
             },
             "fx": {
-              "name": "技術＋匯率",
+              "name": "Technical + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -186566,7 +186566,7 @@
               }
             },
             "rates_vix": {
-              "name": "技術＋利率＋VIX",
+              "name": "Technical + Rates + VIX",
               "features": [
                 "return_1",
                 "return_5",
@@ -186637,7 +186637,7 @@
               }
             },
             "rates_fx": {
-              "name": "技術＋利率＋匯率",
+              "name": "Technical + Rates + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -186709,7 +186709,7 @@
               }
             },
             "vix_fx": {
-              "name": "技術＋VIX＋匯率",
+              "name": "Technical + VIX + FX",
               "features": [
                 "return_1",
                 "return_5",
@@ -186775,7 +186775,7 @@
               }
             },
             "all": {
-              "name": "技術＋全部",
+              "name": "Technical + All",
               "features": [
                 "return_1",
                 "return_5",
