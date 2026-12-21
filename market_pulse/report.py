@@ -77,10 +77,12 @@ def text_report(result):
                     metric, improvement = variant["metrics"], variant["improvement"]
                     ci = "—" if key == "technical" else f"[{100*improvement['ci_low']:+.3f}, {100*improvement['ci_high']:+.3f}]"
                     lines.append(f"| {market['region']} {comparison['horizon']}日 | {variant['name']} | {comparison['n']} | {metric['mae']:.3%} | {pct(improvement['relative_mae_improvement'])} | {ci} | {metric['direction_accuracy']:.1%} |")
-        lines += ["", "區間採配對循環區塊 bootstrap：每塊 5 次預測、4,000 次抽樣、seed=42。差值為原模型絕對誤差減新模型絕對誤差；區間跨 0 代表改善證據不足。整體改善 p 值對三個主要市場、兩個期限、七個新增組合共 42 次比較作 Holm 校正；各狀態／年度的區間未校正，只作診斷。20 日期限或空頭子群樣本仍較少。JSON 另列前／後半段誤差差值、全部預測、訓練日期雜湊及各來源對齊日期。", "", "### 總經資料與時點", "", "利率整合 Leo-CZ/fed-rates-dashboard 的固定版本歷史資料，再從 FRED 延伸與更新：2／10／30 年美債、10 年通膨損益兩平率、10／30 年實質殖利率。VIX 使用 Cboe 官方收盤；匯率使用 Yahoo CAD=X、TWD=X，分別為每 1 美元可兌換的 CAD、TWD，正報酬代表美元升值。", "", "觀測日後第 2 個日曆日 00:00 UTC 才假設可用，按各交易所當地收盤向後對齊，觀測資料超過 10 日即不用；不往回填補。這是保守延遲假設，不是真實發布時間紀錄。歷史值採最新下載版本，未重建 ALFRED 當時版本；仍可能受資料修訂影響，不能稱為完整 point-in-time 回測。", ""]
+        lines += ["", "區間採配對循環區塊 bootstrap：每塊 5 次預測、4,000 次抽樣、seed=42。差值為原模型絕對誤差減新模型絕對誤差；區間跨 0 代表改善證據不足。整體改善 p 值對三個主要市場、兩個期限、七個新增組合共 42 次比較作 Holm 校正；各狀態／年度的區間未校正，只作診斷。20 日期限或空頭子群樣本仍較少。JSON 另列前／後半段誤差差值、全部預測、訓練日期雜湊及各來源對齊日期。", "", "### 總經資料與時點", "", "利率整合 Leo-CZ/fed-rates-dashboard 的固定版本歷史資料，再從 FRED 延伸與更新。若 FRED 下載失敗，改用美國財政部殖利率，並以 10 年期名目殖利率減去同日實質殖利率計算通膨損益兩平率。資料包括2／10／30 年美債、10 年通膨損益兩平率、10／30 年實質殖利率。VIX 使用 Cboe 官方收盤；匯率使用 Yahoo CAD=X、TWD=X，分別為每 1 美元可兌換的 CAD、TWD，正報酬代表美元升值。", "", "觀測日後第 2 個日曆日 00:00 UTC 才假設可用，按各交易所當地收盤向後對齊，觀測資料超過 10 日即不用；不往回填補。這是保守延遲假設，不是真實發布時間紀錄。歷史值採最新下載版本，未重建 ALFRED 當時版本；仍可能受資料修訂影響，不能稱為完整 point-in-time 回測。", ""]
+        if result["manifest"]["macro"]["sources"]["rates"].get("provider") == "US Treasury":
+            lines += ["本次更新使用美國財政部備援資料。", ""]
         for key, series in result["macro"]["series"].items():
             lines.append(f"- {key} 最新來源日期：{series['date']}；{series['units']}。最新來源值不一定已供當天模型使用，對齊日期見 JSON。")
-        lines += ["", "[利率來源 repo](https://github.com/Leo-CZ/fed-rates-dashboard) · [FRED](https://fred.stlouisfed.org/) · [Cboe VIX 歷史資料](https://www.cboe.com/tradable_products/vix/vix_historical_data) · [ALFRED 修訂版本說明](https://alfred.stlouisfed.org/docs/alfred_capturing_data.pdf)", ""]
+        lines += ["", "[利率來源 repo](https://github.com/Leo-CZ/fed-rates-dashboard) · [FRED](https://fred.stlouisfed.org/) · [美國財政部](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed) · [Cboe VIX 歷史資料](https://www.cboe.com/tradable_products/vix/vix_historical_data) · [ALFRED 修訂版本說明](https://alfred.stlouisfed.org/docs/alfred_capturing_data.pdf)", ""]
     if "evaluation" in result:
         lines += stability_report(result)
     p = result["pca"]

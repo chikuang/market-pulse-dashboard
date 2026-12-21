@@ -163,3 +163,35 @@ def test_macro_cache_checksums_and_publication_are_atomic(snapshot):
     (data/sources['vix']['file']).write_text('corrupt')
     with pytest.raises(ValueError, match='Macro checksum'):
         load_macro(data, manifest)
+
+
+def test_fred_unavailable_uses_treasury_and_records_provenance(monkeypatch):
+    from market_pulse.macro import download_rates
+
+    def get(url, **kwargs):
+        if 'fred.stlouisfed.org' in url:
+            raise RuntimeError('403 Forbidden')
+        if 'real_yield' in url:
+            cols = '<TC_10YEAR>2.84</TC_10YEAR><TC_30YEAR>3.22</TC_30YEAR>'
+        else:
+            cols = '<BC_2YEAR>4.81</BC_2YEAR><BC_10YEAR>4.98</BC_10YEAR><BC_30YEAR>5.37</BC_30YEAR>'
+        return f'<feed xmlns="urn:test"><properties><NEW_DATE>2026-12-18</NEW_DATE>{cols}</properties></feed>'
+
+    monkeypatch.setattr('market_pulse.macro.get_text', get)
+    frame, meta = download_rates('2026-12-17', pd.Timestamp('2026-12-21'))
+    assert list(frame.columns) == RATE_COLUMNS
+    assert frame.loc['2026-12-18'].tolist() == [4.81, 4.98, 5.37, 2.14, 2.84, 3.22]
+    assert meta['provider'] == 'US Treasury'
+    assert len(meta['source_urls']) == 2
+    assert all(url.startswith('https://home.treasury.gov/') for url in meta['source_urls'])
+    with pytest.raises(ValueError, match='Missing or stale'):
+        download_rates('2026-12-01', pd.Timestamp('2026-12-21'))
+
+
+@pytest.mark.parametrize('body', ['<bad', '<properties><NEW_DATE>2026-12-18</NEW_DATE></properties>',
+                                  '<properties><NEW_DATE>2025-12-18</NEW_DATE></properties>'])
+def test_bad_treasury_response_stops_refresh(monkeypatch, body):
+    from market_pulse.macro import treasury_curve
+    monkeypatch.setattr('market_pulse.macro.get_text', lambda url: f'<feed>{body}</feed>')
+    with pytest.raises(ValueError, match='Treasury'):
+        treasury_curve('https://example.org/?field_tdr_date_value=2026')

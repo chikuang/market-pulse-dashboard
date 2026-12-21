@@ -5,6 +5,7 @@ from pathlib import Path
 import hashlib
 import json
 import time
+import xml.etree.ElementTree as ET
 from urllib.parse import quote, urlencode
 
 import numpy as np
@@ -123,6 +124,58 @@ def download_fx(url, symbol, limit):
             time.sleep(2 ** attempt)
 
 
+def treasury_curve(url):
+    """Read one year of a nominal or real Treasury curve."""
+    fields = ({"DFII10": "TC_10YEAR", "DFII30": "TC_30YEAR"} if "real_yield" in url
+              else {"DGS2": "BC_2YEAR", "DGS10": "BC_10YEAR", "DGS30": "BC_30YEAR"})
+    try:
+        root = ET.fromstring(get_text(url))
+    except ET.ParseError as exc:
+        raise ValueError(f"Invalid Treasury XML: {url}") from exc
+    rows = []
+    year = int(url.rsplit("=", 1)[-1])
+    for row in root.findall(".//{*}properties"):
+        date = pd.Timestamp(row.findtext("{*}NEW_DATE"))
+        if date.year != year:
+            raise ValueError(f"Unexpected Treasury date: {date}")
+        rows.append([date] + [float(row.findtext("{*}" + field) or "nan") for field in fields.values()])
+    frame = pd.DataFrame(rows, columns=["date", *fields]).set_index("date")
+    if frame.index.has_duplicates or frame.isna().any().any():
+        raise ValueError(f"Duplicate date or missing Treasury yield: {url}")
+    return frame
+
+
+def download_rates(start, limit):
+    end = limit - pd.Timedelta(days=1)
+    urls = [f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={s}&cosd={start}&coed={end.date()}" for s in RATE_COLUMNS]
+    try:
+        with ThreadPoolExecutor(max_workers=6) as executor:
+            downloaded = list(executor.map(download_fred, urls))
+        fresh = pd.concat([frame for frame, _ in downloaded], axis=1)[RATE_COLUMNS]
+        return fresh, {"provider": "FRED", "source_urls": [url for _, url in downloaded]}
+    except (RuntimeError, ValueError, KeyError) as exc:
+        print(f"FRED unavailable ({exc}). Using US Treasury yield curves.", flush=True)
+
+    base = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
+    urls = [f"{base}?data=daily_treasury_{kind}yield_curve&field_tdr_date_value={year}"
+            for year in range(pd.Timestamp(start).year, end.year + 1) for kind in ("", "real_")]
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        curves = list(executor.map(treasury_curve, urls))
+    yearly = []
+    for nominal, real in zip(curves[::2], curves[1::2]):
+        if not nominal.index.equals(real.index):
+            raise ValueError("Treasury nominal and real observation dates differ")
+        yearly.append(nominal.join(real))
+    fresh = pd.concat(yearly).sort_index()
+    fresh["T10YIE"] = (fresh["DGS10"] - fresh["DFII10"]).round(2)
+    fresh = fresh[RATE_COLUMNS]
+    valid = fresh.loc[(fresh.index >= pd.Timestamp(start)) & (fresh.index < limit)]
+    dates = pd.DatetimeIndex([pd.Timestamp(start), *valid.index, limit])
+    if dates.to_series().diff().max() > pd.Timedelta(days=POLICY["maximum_observation_age_days"]):
+        raise ValueError("Missing or stale Treasury history")
+    return fresh, {"provider": "US Treasury", "source_urls": urls, "T10YIE": "DGS10 - DFII10"}
+
+
 def refresh_macro(directory, start, now, as_of=None):
     print("Downloading upstream rates, FRED, Cboe VIX and USD exchange rates…", flush=True)
     limit = min(pd.Timestamp(now).tz_convert("UTC").normalize().tz_localize(None),
@@ -130,20 +183,15 @@ def refresh_macro(directory, start, now, as_of=None):
     seed_text = get_text(SEED_URL)
     seed = parse_rates(seed_text, seed=True)
     seed = seed[(seed.index >= start) & (seed.index < limit)]
-    end = str((limit-pd.Timedelta(days=1)).date())
-    urls = [f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={start}&coed={end}" for series in RATE_COLUMNS]
-    with ThreadPoolExecutor(max_workers=6) as executor:
-        downloaded = list(executor.map(download_fred, urls))
-        fresh = pd.concat([frame for frame, _ in downloaded], axis=1)[RATE_COLUMNS]
-        urls = [url for _, url in downloaded]
+    fresh, rate_metadata = download_rates(start, limit)
     fresh = fresh[(fresh.index >= start) & (fresh.index < limit)]
     overlap = fresh.index.intersection(seed.index)
     differences = int(((fresh.loc[overlap] - seed.loc[overlap]).abs() > 1e-8).sum().sum())
-    # Preserve the upstream history; original FRED observations extend and revise it.
+    # Preserve the upstream history; the selected provider extends and revises it.
     rates = fresh.combine_first(seed).sort_index()[RATE_COLUMNS]
     entries = {
         "rates_seed": save_snapshot(directory, "rates_seed", seed, {"source_url": SEED_URL, "repository_commit": SEED_COMMIT, "original_sha256": hashlib.sha256(seed_text.encode()).hexdigest(), "units": "percent per year"}),
-        "rates": save_snapshot(directory, "rates", rates, {"source_urls": urls, "seed_commit": SEED_COMMIT, "overlap_revisions": differences, "seed_only_values": int((rates.notna() & fresh.reindex(rates.index).isna()).sum().sum()), "units": "percent per year; differences in percentage points"}),
+        "rates": save_snapshot(directory, "rates", rates, {**rate_metadata, "seed_commit": SEED_COMMIT, "overlap_revisions": differences, "seed_only_values": int((rates.notna() & fresh.reindex(rates.index).isna()).sum().sum()), "units": "percent per year; differences in percentage points"}),
     }
     vix = pd.read_csv(StringIO(get_text(VIX_URL)))
     vix["date"] = pd.to_datetime(vix.DATE, format="%m/%d/%Y")

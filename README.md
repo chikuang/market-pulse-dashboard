@@ -79,7 +79,7 @@ python -m pytest -q
 | VIX | [Cboe 官方日線](https://www.cboe.com/tradable_products/vix/vix_historical_data) | 收盤、5 觀測日點數變化、相對 20 日均值，共 3 項 |
 | USD/CAD、USD/TWD | Yahoo `CAD=X`、`TWD=X`，分別為 CAD／1 USD、TWD／1 USD | 各自 5／20 觀測日 log 變化，共 4 項；正值代表美元升值 |
 
-利率來源 repo 固定於 commit `def6a4d5a9a75e1a123476750a80b9aa5c8576da`，作為可稽核歷史底稿；保留六個原始序列，`BE10` 對應 FRED `T10YIE`。每次從 FRED 重新下載 `DGS2,DGS10,DGS30,T10YIE,DFII10,DFII30` 以延伸至最新並修訂重疊值，FRED 有值時優先；原始 CSV 的 SHA-256、重疊修訂個數及底稿獨有值個數寫入 manifest。沒有執行來源 repo 的程式。利率數值單位是年百分率，利差／變化是百分點。FedWatch 快照沒有足夠長的連續歷史，因此沒有輸入回測。
+利率來源 repo 固定於 commit `def6a4d5a9a75e1a123476750a80b9aa5c8576da`，作為可稽核歷史底稿；保留六個原始序列，`BE10` 對應 FRED `T10YIE`。每次優先從 FRED 重新下載 `DGS2,DGS10,DGS30,T10YIE,DFII10,DFII30` 以延伸至最新並修訂重疊值，FRED 有值時優先；原始 CSV 的 SHA-256、重疊修訂個數及底稿獨有值個數寫入 manifest。若 FRED 下載或解析失敗，改用[美國財政部](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed)按年提供的名目與實質殖利率，並以同日 DGS10 減 DFII10 計算 [T10YIE](https://fred.stlouisfed.org/series/T10YIE)。實際來源及網址記錄於 manifest。沒有執行來源 repo 的程式。利率數值單位是年百分率，利差／變化是百分點。FedWatch 快照沒有足夠長的連續歷史，因此沒有輸入回測。
 
 **可用時間假設**：每筆宏觀觀測在觀測日後第 2 個日曆日 00:00 UTC 才可用。依加拿大／美國 16:00、台灣 13:30 當地收盤（含夏令時間）向後 `asof` 對齊，不往回補值、不插值。超過 10 日的觀測不使用。先在各來源的有效觀測序列上計算變化，再對齊股票交易日；假日不製造零報酬。圖表展示最新來源值，模型可能使用較早的值，兩者的日期分開呈現。
 
