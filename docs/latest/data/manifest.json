@@ -1,6 +1,6 @@
 {
   "provider": "Yahoo Finance chart endpoint (unofficial)",
-  "fetched_at_utc": "2026-12-18T11:24:56.426697+00:00",
+  "fetched_at_utc": "2026-12-21T16:13:37.412559+00:00",
   "requested_as_of": null,
   "price_basis": "Unadjusted price indices; excludes dividends and FX conversion",
   "markets": {
@@ -13,12 +13,12 @@
       "close": "16:00",
       "color": "#53d3ad",
       "file": "CA.csv",
-      "sha256": "7a84de3f12783140984bcd2504877668e120f7a346b2b24cb97c14e830b89a4a",
-      "rows": 2752,
+      "sha256": "64e08acfab695c690f6987701e15297cfc73325ee8496498ffaf158610782046",
+      "rows": 2753,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-17",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797593096&interval=1d&events=history",
-      "cutoff_utc": "2026-12-18T11:24:56.426697+00:00",
+      "last_date": "2026-12-18",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=1451606400&period2=1797869617&interval=1d&events=history",
+      "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
       "missing_ohlc_rows_dropped": 0
     },
     "US": {
@@ -30,12 +30,12 @@
       "close": "16:00",
       "color": "#82aaff",
       "file": "US.csv",
-      "sha256": "2aa8b1637262b189a130fe977169102dd6b779348918297064fd9f408b1ac706",
-      "rows": 2756,
+      "sha256": "2f8e76c33be504571f8a820363c440a22807e595465b536f1dae016720fc3c4c",
+      "rows": 2757,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-17",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797593096&interval=1d&events=history",
-      "cutoff_utc": "2026-12-18T11:24:56.426697+00:00",
+      "last_date": "2026-12-18",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1451606400&period2=1797869617&interval=1d&events=history",
+      "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
       "missing_ohlc_rows_dropped": 0
     },
     "TW": {
@@ -47,13 +47,13 @@
       "close": "13:30",
       "color": "#ffb66e",
       "file": "TW.csv",
-      "sha256": "423e53b657e30362a7be914fdcefeba09720d1b6f6a6fe66a2d309ef3cb9c96f",
-      "rows": 2661,
+      "sha256": "9922a38da34473da5eaa150ca0210955ffcf4ab7f09cfa5ad0d7fb0ae6ac6681",
+      "rows": 2662,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-17",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797593096&interval=1d&events=history",
-      "cutoff_utc": "2026-12-18T11:24:56.426697+00:00",
-      "missing_ohlc_rows_dropped": 8
+      "last_date": "2026-12-18",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?period1=1451606400&period2=1797869617&interval=1d&events=history",
+      "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
+      "missing_ohlc_rows_dropped": 9
     },
     "NASDAQ": {
       "symbol": "^IXIC",
@@ -64,12 +64,12 @@
       "close": "16:00",
       "color": "#bd9bff",
       "file": "NASDAQ.csv",
-      "sha256": "e084232fe98dc06abe61b90014cbf7b8e4a3c6a58807dcbd878d4262be6d9893",
-      "rows": 2756,
+      "sha256": "636a4801abfe66e11e951223e4d08364dd2211547f36c2cbd76e9dc0a64d0d25",
+      "rows": 2757,
       "first_date": "2016-01-04",
-      "last_date": "2026-12-17",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797593096&interval=1d&events=history",
-      "cutoff_utc": "2026-12-18T11:24:56.426697+00:00",
+      "last_date": "2026-12-18",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1451606400&period2=1797869617&interval=1d&events=history",
+      "cutoff_utc": "2026-12-21T16:13:37.412559+00:00",
       "missing_ohlc_rows_dropped": 0
     }
   },
@@ -94,54 +94,72 @@
         "last_date": "2026-08-31"
       },
       "rates": {
+        "provider": "US Treasury",
         "source_urls": [
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2016-01-01&coed=2026-12-17",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2016-01-01&coed=2026-12-17",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2016-01-01&coed=2026-12-17",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2016-01-01&coed=2026-12-17",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2016-01-01&coed=2026-12-17",
-          "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30&cosd=2016-01-01&coed=2026-12-17"
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2016",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2016",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2017",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2017",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2018",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2018",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2019",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2019",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2020",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2020",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2021",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2021",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2022",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2022",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2023",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2023",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2024",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2024",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2025",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026"
         ],
+        "T10YIE": "DGS10 - DFII10",
         "seed_commit": "def6a4d5a9a75e1a123476750a80b9aa5c8576da",
         "overlap_revisions": 0,
         "seed_only_values": 0,
         "units": "percent per year; differences in percentage points",
         "file": "macro-rates.csv",
-        "sha256": "51f15e25c6ac0248af1f989fd78189e57ccb4047553b0666e14cc71fb0a10a1b",
-        "rows": 2859,
+        "sha256": "9598e18e6e28c6199fd8db687bb474be2476d3d77ce69024a75b468a9285a2b6",
+        "rows": 2823,
         "first_date": "2016-01-04",
-        "last_date": "2026-12-16"
+        "last_date": "2026-12-18"
       },
       "vix": {
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "units": "VIX index points (30-day implied volatility, annualized %)",
         "file": "macro-vix.csv",
-        "sha256": "f103f9261fa9eb545655564d41eb3addc2a7e16959d38ce1ba15642528318d80",
-        "rows": 2790,
+        "sha256": "cbce51a88a2fc66c35a119378e31d916b8e0ab27e79d39d4b648515ff4b952de",
+        "rows": 2791,
         "first_date": "2016-01-04",
-        "last_date": "2026-12-17"
+        "last_date": "2026-12-18"
       },
       "usdcad": {
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1797552000&interval=1d",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?period1=1451606400&period2=1797811200&interval=1d",
         "symbol": "CAD=X",
         "missing_close_rows_dropped": 8,
         "units": "CAD per 1 USD; positive return = USD appreciation",
         "file": "macro-usdcad.csv",
-        "sha256": "62a7768b24d4c6034cf122c15e015640cefca26a8ab636da0c3789adeaef8e27",
-        "rows": 2852,
+        "sha256": "0bb81e213760f68ead2159694586400c3ec4798f106679f279094ae20a4478cc",
+        "rows": 2853,
         "first_date": "2016-01-01",
-        "last_date": "2026-12-17"
+        "last_date": "2026-12-18"
       },
       "usdtwd": {
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1797552000&interval=1d",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?period1=1451606400&period2=1797811200&interval=1d",
         "symbol": "TWD=X",
         "missing_close_rows_dropped": 8,
         "units": "TWD per 1 USD; positive return = USD appreciation",
         "file": "macro-usdtwd.csv",
-        "sha256": "0385ba2d84cb4fea0220c4b119d5c859dcd057f300012e4a841ef0b71bd4a6db",
-        "rows": 2852,
+        "sha256": "02eac2c65ca9f3e0346311c56592adf98e4872d98e8f198c632e8940685f61de",
+        "rows": 2853,
         "first_date": "2016-01-01",
-        "last_date": "2026-12-17"
+        "last_date": "2026-12-18"
       }
     }
   }
