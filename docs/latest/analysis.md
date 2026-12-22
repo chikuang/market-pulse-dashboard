@@ -1,15 +1,15 @@
 # Market Pulse research report
 
-Generated 2026-12-21T16:26:45.409800+00:00 UTC
+Generated 2026-12-22T12:46:33.007318+00:00 UTC
 
 Each index uses its latest available completed session. Dates may differ. Returns exclude dividends and currency conversion.
 
 | Market | Date | Close | 20-day return | Year to date | K / D | RSI | Annualized volatility |
 |---|---|---:|---:|---:|---:|---:|---:|
-| S&P/TSX Composite | 2026-12-18 | 34,779.30 | +4.79% | +9.67% | 32.6 / 32.4 | 47.6 | 15.8% |
-| S&P 500 | 2026-12-18 | 7,301.33 | +1.75% | +6.66% | 55.9 / 37.7 | 52.0 | 30.0% |
-| Taiwan Weighted Index | 2026-12-18 | 38,437.38 | +6.67% | +32.71% | 45.7 / 31.1 | 45.2 | 54.3% |
-| Nasdaq Composite | 2026-12-18 | 24,888.18 | +4.23% | +7.08% | 63.7 / 43.4 | 55.7 | 40.6% |
+| S&P/TSX Composite | 2026-12-21 | 34,956.60 | +2.57% | +10.23% | 40.9 / 35.2 | 50.0 | 13.1% |
+| S&P 500 | 2026-12-21 | 7,349.16 | +6.35% | +7.36% | 69.4 / 48.3 | 53.9 | 26.4% |
+| Taiwan Weighted Index | 2026-12-21 | 39,520.69 | +7.36% | +36.45% | 63.1 / 41.7 | 49.6 | 54.7% |
+| Nasdaq Composite | 2026-12-21 | 25,017.28 | +10.61% | +7.64% | 73.3 / 53.3 | 56.7 | 34.7% |
 
 ## Trends and forecasts
 
@@ -17,27 +17,27 @@ Forecasts cover 5 or 20 local trading days from each market’s date. Refresh st
 
 ### S&P/TSX Composite
 
-Below both moving averages. Distance from the 200-day average is -0.39%. Drawdown from the highest close is -5.89%. K is above D. The MACD histogram is zero or negative.
-- 5 trading days. Forecast return +0.34%, with an 80% empirical band of -1.67% to +2.45%. Across 349 non-overlapping out-of-sample forecasts, MAE was 1.47% (no change 1.49%, historical mean 1.48%). Directional accuracy was 53.6% (always up 60.5%). MAE beats both benchmarks.
-- 20 trading days. Forecast return +1.25%, with an 80% empirical band of -3.33% to +5.82%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.38% (no change 3.38%, historical mean 3.25%). Directional accuracy was 47.1% (always up 70.1%). MAE does not beat both benchmarks.
+Above both moving averages. Distance from the 200-day average is +0.09%. Drawdown from the highest close is -5.41%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.37%, with an 80% empirical band of -1.63% to +2.48%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.47% (no change 1.49%, historical mean 1.48%). Directional accuracy was 53.7% (always up 60.6%). MAE beats both benchmarks.
+- 20 trading days. Forecast return +1.00%, with an 80% empirical band of -3.57% to +5.55%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.38% (no change 3.38%, historical mean 3.25%). Directional accuracy was 47.1% (always up 70.1%). MAE does not beat both benchmarks.
 
 ### S&P 500
 
-Mixed short- and long-term trends. Distance from the 200-day average is -1.06%. Drawdown from the highest close is -6.62%. K is above D. The MACD histogram is positive.
-- 5 trading days. Forecast return +0.30%, with an 80% empirical band of -2.86% to +3.01%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.86% (no change 1.84%, historical mean 1.81%). Directional accuracy was 54.3% (always up 60.6%). MAE does not beat both benchmarks.
-- 20 trading days. Forecast return +1.88%, with an 80% empirical band of -4.14% to +6.39%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.69% (no change 3.95%, historical mean 3.73%). Directional accuracy was 63.2% (always up 65.5%). MAE beats both benchmarks.
+Mixed short- and long-term trends. Distance from the 200-day average is -0.45%. Drawdown from the highest close is -6.01%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.39%, with an 80% empirical band of -2.77% to +3.10%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.86% (no change 1.84%, historical mean 1.81%). Directional accuracy was 54.3% (always up 60.6%). MAE does not beat both benchmarks.
+- 20 trading days. Forecast return +1.68%, with an 80% empirical band of -4.32% to +6.18%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.69% (no change 3.95%, historical mean 3.73%). Directional accuracy was 63.2% (always up 65.5%). MAE beats both benchmarks.
 
 ### Taiwan Weighted Index
 
-Below both moving averages. Distance from the 200-day average is -8.81%. Drawdown from the highest close is -22.85%. K is above D. The MACD histogram is positive.
-- 5 trading days. Forecast return +1.10%, with an 80% empirical band of -2.30% to +4.45%. Across 338 non-overlapping out-of-sample forecasts, MAE was 2.25% (no change 2.28%, historical mean 2.25%). Directional accuracy was 58.0% (always up 60.1%). MAE beats both benchmarks.
-- 20 trading days. Forecast return +5.80%, with an 80% empirical band of -1.17% to +13.18%. Across 84 non-overlapping out-of-sample forecasts, MAE was 4.40% (no change 4.56%, historical mean 4.33%). Directional accuracy was 64.3% (always up 65.5%). MAE does not beat both benchmarks.
+Mixed short- and long-term trends. Distance from the 200-day average is -6.29%. Drawdown from the highest close is -20.68%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +1.01%, with an 80% empirical band of -2.38% to +4.36%. Across 338 non-overlapping out-of-sample forecasts, MAE was 2.25% (no change 2.28%, historical mean 2.25%). Directional accuracy was 58.0% (always up 60.1%). MAE beats both benchmarks.
+- 20 trading days. Forecast return +5.77%, with an 80% empirical band of -1.19% to +13.15%. Across 84 non-overlapping out-of-sample forecasts, MAE was 4.40% (no change 4.56%, historical mean 4.33%). Directional accuracy was 64.3% (always up 65.5%). MAE does not beat both benchmarks.
 
 ### Nasdaq Composite
 
-Mixed short- and long-term trends. Distance from the 200-day average is -1.52%. Drawdown from the highest close is -9.82%. K is above D. The MACD histogram is positive.
-- 5 trading days. Forecast return +0.28%, with an 80% empirical band of -3.92% to +3.46%. Across 350 non-overlapping out-of-sample forecasts, MAE was 2.37% (no change 2.37%, historical mean 2.34%). Directional accuracy was 56.0% (always up 57.7%). MAE does not beat both benchmarks.
-- 20 trading days. Forecast return +2.44%, with an 80% empirical band of -6.99% to +8.28%. Across 87 non-overlapping out-of-sample forecasts, MAE was 5.09% (no change 5.24%, historical mean 5.02%). Directional accuracy was 60.9% (always up 62.1%). MAE does not beat both benchmarks.
+Mixed short- and long-term trends. Distance from the 200-day average is -1.06%. Drawdown from the highest close is -9.36%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.39%, with an 80% empirical band of -3.82% to +3.58%. Across 350 non-overlapping out-of-sample forecasts, MAE was 2.37% (no change 2.37%, historical mean 2.34%). Directional accuracy was 56.0% (always up 57.7%). MAE does not beat both benchmarks.
+- 20 trading days. Forecast return +2.36%, with an 80% empirical band of -7.05% to +8.20%. Across 87 non-overlapping out-of-sample forecasts, MAE was 5.09% (no change 5.24%, historical mean 5.02%). Directional accuracy was 60.9% (always up 62.1%). MAE does not beat both benchmarks.
 
 ## Rates, VIX and exchange rates
 
@@ -45,14 +45,14 @@ All eight models share training observations, forecast dates and target dates. E
 
 | Market / horizon | Model | Forecasts | MAE | Improvement | 95% CI for MAE difference (pp) | Directional accuracy |
 |---|---|---:|---:|---:|---:|---:|
-| Canada 5 days | Technical (matched sample) | 349 | 1.475% | +0.00% | — | 53.6% |
-| Canada 5 days | Technical + Rates | 349 | 1.540% | -4.47% | [-0.131, -0.008] | 50.4% |
-| Canada 5 days | Technical + VIX | 349 | 1.492% | -1.19% | [-0.054, +0.010] | 53.9% |
-| Canada 5 days | Technical + FX | 349 | 1.513% | -2.60% | [-0.108, +0.007] | 54.7% |
-| Canada 5 days | Technical + Rates + VIX | 349 | 1.549% | -5.03% | [-0.138, -0.017] | 54.2% |
-| Canada 5 days | Technical + Rates + FX | 349 | 1.541% | -4.47% | [-0.135, -0.002] | 56.4% |
-| Canada 5 days | Technical + VIX + FX | 349 | 1.512% | -2.57% | [-0.082, +0.000] | 52.7% |
-| Canada 5 days | Technical + All | 349 | 1.546% | -4.86% | [-0.139, -0.009] | 54.2% |
+| Canada 5 days | Technical (matched sample) | 350 | 1.474% | +0.00% | — | 53.7% |
+| Canada 5 days | Technical + Rates | 350 | 1.539% | -4.41% | [-0.131, -0.007] | 50.6% |
+| Canada 5 days | Technical + VIX | 350 | 1.492% | -1.18% | [-0.053, +0.010] | 54.0% |
+| Canada 5 days | Technical + FX | 350 | 1.512% | -2.60% | [-0.107, +0.008] | 54.9% |
+| Canada 5 days | Technical + Rates + VIX | 350 | 1.548% | -4.98% | [-0.138, -0.017] | 54.3% |
+| Canada 5 days | Technical + Rates + FX | 350 | 1.539% | -4.42% | [-0.133, -0.004] | 56.6% |
+| Canada 5 days | Technical + VIX + FX | 350 | 1.512% | -2.56% | [-0.079, +0.001] | 52.9% |
+| Canada 5 days | Technical + All | 350 | 1.545% | -4.79% | [-0.137, -0.009] | 54.3% |
 | Canada 20 days | Technical (matched sample) | 87 | 3.383% | +0.00% | — | 47.1% |
 | Canada 20 days | Technical + Rates | 87 | 3.366% | +0.48% | [-0.429, +0.450] | 50.6% |
 | Canada 20 days | Technical + VIX | 87 | 3.445% | -1.83% | [-0.373, +0.155] | 56.3% |
@@ -118,12 +118,10 @@ A fixed snapshot of Leo-CZ/fed-rates-dashboard supplies historical rates. FRED p
 
 The model assumes observations become available at 00:00 UTC two calendar days later. Each local close uses the latest available observation up to ten days old. Actual release times can vary. The analysis uses revised history and cannot reconstruct all data available at the time.
 
-This update used the US Treasury fallback.
-
 - rates as of 2026-12-18 (percent per year; differences in percentage points). The latest value may postdate the model cutoff. See the JSON for dates used.
-- vix as of 2026-12-18 (VIX index points (30-day implied volatility, annualized %)). The latest value may postdate the model cutoff. See the JSON for dates used.
-- usdcad as of 2026-12-18 (CAD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
-- usdtwd as of 2026-12-18 (TWD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
+- vix as of 2026-12-21 (VIX index points (30-day implied volatility, annualized %)). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdcad as of 2026-12-21 (CAD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdtwd as of 2026-12-21 (TWD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
 
 [Historical rates](https://github.com/Leo-CZ/fed-rates-dashboard) · [FRED](https://fred.stlouisfed.org/) · [US Treasury](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed) · [Cboe VIX history](https://www.cboe.com/tradable_products/vix/vix_historical_data) · [ALFRED data vintages](https://alfred.stlouisfed.org/docs/alfred_capturing_data.pdf)
 
@@ -138,7 +136,7 @@ Passing requires at least 1% lower overall MAE, a positive lower 95% confidence 
 
 | Market | Horizon | Test dates / forecasts | Lowest overall MAE | Passed all checks |
 |---|---:|---|---|---|
-| Canada | 5 days | 2020-01-02 to 2026-12-14 / 349 | Technical (matched sample) | None |
+| Canada | 5 days | 2020-01-02 to 2026-12-21 / 350 | Technical (matched sample) | None |
 | Canada | 20 days | 2020-01-02 to 2026-12-07 / 87 | Technical + Rates | None |
 | US | 5 days | 2020-01-02 to 2026-12-18 / 350 | Technical + VIX | None |
 | US | 20 days | 2020-01-02 to 2026-12-04 / 87 | Technical (matched sample) | None |
@@ -151,13 +149,13 @@ Positive values indicate lower errors. The bootstrap resamples paired errors and
 
 | Market / horizon | Model | Overall | Bull | Bear | High volatility | Normal volatility | Years improved | Holm p |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| CA 5 days | Technical + Rates | -4.5% | -1.1% (n=276) | -11.5% (n=73) | -7.2% (n=107) | -2.5% (n=242) | 1/6 | 1.0000 |
-| CA 5 days | Technical + VIX | -1.2% | -0.2% (n=276) | -3.2% (n=73) | -3.2% (n=107) | +0.2% (n=242) | 2/6 | 1.0000 |
-| CA 5 days | Technical + FX | -2.6% | -0.2% (n=276) | -7.5% (n=73) | -5.1% (n=107) | -0.8% (n=242) | 2/6 | 1.0000 |
-| CA 5 days | Technical + Rates + VIX | -5.0% | -1.7% (n=276) | -12.0% (n=73) | -9.3% (n=107) | -2.0% (n=242) | 1/6 | 1.0000 |
-| CA 5 days | Technical + Rates + FX | -4.5% | -0.7% (n=276) | -12.2% (n=73) | -8.4% (n=107) | -1.7% (n=242) | 1/6 | 1.0000 |
-| CA 5 days | Technical + VIX + FX | -2.6% | -1.1% (n=276) | -5.7% (n=73) | -5.2% (n=107) | -0.7% (n=242) | 1/6 | 1.0000 |
-| CA 5 days | Technical + All | -4.9% | -1.4% (n=276) | -12.0% (n=73) | -9.1% (n=107) | -1.8% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + Rates | -4.4% | -1.1% (n=276) | -11.3% (n=74) | -7.0% (n=108) | -2.5% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + VIX | -1.2% | -0.2% (n=276) | -3.1% (n=74) | -3.1% (n=108) | +0.2% (n=242) | 2/6 | 1.0000 |
+| CA 5 days | Technical + FX | -2.6% | -0.2% (n=276) | -7.5% (n=74) | -5.1% (n=108) | -0.8% (n=242) | 2/6 | 1.0000 |
+| CA 5 days | Technical + Rates + VIX | -5.0% | -1.7% (n=276) | -11.8% (n=74) | -9.1% (n=108) | -2.0% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + Rates + FX | -4.4% | -0.7% (n=276) | -12.0% (n=74) | -8.2% (n=108) | -1.7% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + VIX + FX | -2.6% | -1.1% (n=276) | -5.7% (n=74) | -5.1% (n=108) | -0.7% (n=242) | 1/6 | 1.0000 |
+| CA 5 days | Technical + All | -4.8% | -1.4% (n=276) | -11.8% (n=74) | -8.9% (n=108) | -1.8% (n=242) | 1/6 | 1.0000 |
 | CA 20 days | Technical + Rates | +0.5% | +1.9% (n=71) | -2.7% (n=16) | -5.2% (n=28) | +5.2% (n=59) | 2/6 | 1.0000 |
 | CA 20 days | Technical + VIX | -1.8% | +2.9% (n=71) | -12.7% (n=16) | -6.9% (n=28) | +2.4% (n=59) | 3/6 | 1.0000 |
 | CA 20 days | Technical + FX | -1.6% | -2.2% (n=71) | -0.4% (n=16) | -1.0% (n=28) | -2.1% (n=59) | 2/6 | 1.0000 |
@@ -202,13 +200,13 @@ Years refer to forecast start dates. Targets can fall in the following year. Par
 
 | Model | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (partial) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Technical + Rates | -13.3% | -2.5% | -8.0% | -3.0% | -2.4% | +6.8% | -1.7% |
-| Technical + VIX | -4.5% | -0.4% | +0.0% | -0.1% | -2.9% | +1.1% | +0.4% |
+| Technical + Rates | -13.3% | -2.5% | -8.0% | -3.0% | -2.4% | +6.8% | -1.3% |
+| Technical + VIX | -4.5% | -0.4% | +0.0% | -0.1% | -2.9% | +1.1% | +0.5% |
 | Technical + FX | -10.0% | +0.3% | -1.7% | -1.7% | +3.2% | -2.4% | +0.1% |
-| Technical + Rates + VIX | -12.3% | -4.8% | -9.3% | -1.8% | -6.8% | +5.3% | -0.6% |
-| Technical + Rates + FX | -12.5% | -0.8% | -13.5% | -4.3% | -1.1% | +10.6% | -1.5% |
+| Technical + Rates + VIX | -12.3% | -4.8% | -9.3% | -1.8% | -6.8% | +5.3% | -0.3% |
+| Technical + Rates + FX | -12.5% | -0.8% | -13.5% | -4.3% | -1.1% | +10.6% | -1.2% |
 | Technical + VIX + FX | -6.8% | -2.3% | -3.7% | +0.1% | -0.5% | -2.0% | +0.0% |
-| Technical + All | -11.4% | -1.9% | -14.4% | -3.4% | -5.1% | +9.8% | -1.2% |
+| Technical + All | -11.4% | -1.9% | -14.4% | -3.4% | -5.1% | +9.8% | -0.8% |
 
 #### CA · 20 days
 
@@ -274,12 +272,12 @@ The model uses information available at the forecast date for [time series valid
 
 ## Principal component analysis
 
-Standardized daily log returns cover 756 shared dates from 2023-09-08 to 2026-12-18. PC1, PC2 and PC3 respectively explain 58.9% / 32.3% / 8.9% of the variance.
+Standardized daily log returns cover 756 shared dates from 2023-09-11 to 2026-12-21. PC1, PC2 and PC3 respectively explain 58.9% / 32.2% / 8.9% of the variance.
 
 | Component | Canada | US | Taiwan |
 |---|---:|---:|---:|
-| PC1 | +0.688 | +0.695 | +0.207 |
-| PC2 | -0.183 | -0.110 | +0.977 |
+| PC1 | +0.688 | +0.695 | +0.209 |
+| PC2 | -0.184 | -0.111 | +0.977 |
 | PC3 | -0.702 | +0.710 | -0.052 |
 
 Component weights measure relationships between returns. They do not represent stock holdings or imply causation. Taiwan closes before North America, so same-day returns reflect different information. The forecasting models exclude cross-market PCA.
