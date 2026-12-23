@@ -1,6 +1,6 @@
 # Market Pulse research report
 
-Generated 2026-12-22T12:46:33.007318+00:00 UTC
+Generated 2026-12-23T12:24:27.700780+00:00 UTC
 
 Each index uses its latest available completed session. Dates may differ. Returns exclude dividends and currency conversion.
 
@@ -118,10 +118,10 @@ A fixed snapshot of Leo-CZ/fed-rates-dashboard supplies historical rates. FRED p
 
 The model assumes observations become available at 00:00 UTC two calendar days later. Each local close uses the latest available observation up to ten days old. Actual release times can vary. The analysis uses revised history and cannot reconstruct all data available at the time.
 
-- rates as of 2026-12-18 (percent per year; differences in percentage points). The latest value may postdate the model cutoff. See the JSON for dates used.
-- vix as of 2026-12-21 (VIX index points (30-day implied volatility, annualized %)). The latest value may postdate the model cutoff. See the JSON for dates used.
-- usdcad as of 2026-12-21 (CAD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
-- usdtwd as of 2026-12-21 (TWD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
+- rates as of 2026-12-21 (percent per year; differences in percentage points). The latest value may postdate the model cutoff. See the JSON for dates used.
+- vix as of 2026-12-22 (VIX index points (30-day implied volatility, annualized %)). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdcad as of 2026-12-22 (CAD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdtwd as of 2026-12-22 (TWD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
 
 [Historical rates](https://github.com/Leo-CZ/fed-rates-dashboard) · [FRED](https://fred.stlouisfed.org/) · [US Treasury](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed) · [Cboe VIX history](https://www.cboe.com/tradable_products/vix/vix_historical_data) · [ALFRED data vintages](https://alfred.stlouisfed.org/docs/alfred_capturing_data.pdf)
 
