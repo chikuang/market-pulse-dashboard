@@ -1,15 +1,15 @@
 # Market Pulse research report
 
-Generated 2026-12-23T12:24:27.700780+00:00 UTC
+Generated 2026-12-24T12:33:30.391527+00:00 UTC
 
 Each index uses its latest available completed session. Dates may differ. Returns exclude dividends and currency conversion.
 
 | Market | Date | Close | 20-day return | Year to date | K / D | RSI | Annualized volatility |
 |---|---|---:|---:|---:|---:|---:|---:|
-| S&P/TSX Composite | 2026-12-21 | 34,956.60 | +2.57% | +10.23% | 40.9 / 35.2 | 50.0 | 13.1% |
-| S&P 500 | 2026-12-21 | 7,349.16 | +6.35% | +7.36% | 69.4 / 48.3 | 53.9 | 26.4% |
-| Taiwan Weighted Index | 2026-12-21 | 39,520.69 | +7.36% | +36.45% | 63.1 / 41.7 | 49.6 | 54.7% |
-| Nasdaq Composite | 2026-12-21 | 25,017.28 | +10.61% | +7.64% | 73.3 / 53.3 | 56.7 | 34.7% |
+| S&P/TSX Composite | 2026-12-23 | 35,274.80 | +3.20% | +11.23% | 64.6 / 48.0 | 54.5 | 13.1% |
+| S&P 500 | 2026-12-23 | 7,378.44 | +2.46% | +7.79% | 84.0 / 66.4 | 54.9 | 21.0% |
+| Taiwan Weighted Index | 2026-12-23 | 37,271.13 | -2.42% | +28.68% | 62.7 / 54.7 | 41.7 | 44.2% |
+| Nasdaq Composite | 2026-12-23 | 25,028.96 | +5.46% | +7.69% | 81.4 / 67.6 | 56.3 | 27.0% |
 
 ## Trends and forecasts
 
@@ -17,27 +17,27 @@ Forecasts cover 5 or 20 local trading days from each market’s date. Refresh st
 
 ### S&P/TSX Composite
 
-Above both moving averages. Distance from the 200-day average is +0.09%. Drawdown from the highest close is -5.41%. K is above D. The MACD histogram is positive.
-- 5 trading days. Forecast return +0.37%, with an 80% empirical band of -1.63% to +2.48%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.47% (no change 1.49%, historical mean 1.48%). Directional accuracy was 53.7% (always up 60.6%). MAE beats both benchmarks.
-- 20 trading days. Forecast return +1.00%, with an 80% empirical band of -3.57% to +5.55%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.38% (no change 3.38%, historical mean 3.25%). Directional accuracy was 47.1% (always up 70.1%). MAE does not beat both benchmarks.
+Above both moving averages. Distance from the 200-day average is +0.95%. Drawdown from the highest close is -4.55%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.44%, with an 80% empirical band of -1.56% to +2.55%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.47% (no change 1.49%, historical mean 1.48%). Directional accuracy was 53.7% (always up 60.6%). MAE beats both benchmarks.
+- 20 trading days. Forecast return +0.94%, with an 80% empirical band of -3.63% to +5.49%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.38% (no change 3.38%, historical mean 3.25%). Directional accuracy was 47.1% (always up 70.1%). MAE does not beat both benchmarks.
 
 ### S&P 500
 
-Mixed short- and long-term trends. Distance from the 200-day average is -0.45%. Drawdown from the highest close is -6.01%. K is above D. The MACD histogram is positive.
-- 5 trading days. Forecast return +0.39%, with an 80% empirical band of -2.77% to +3.10%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.86% (no change 1.84%, historical mean 1.81%). Directional accuracy was 54.3% (always up 60.6%). MAE does not beat both benchmarks.
-- 20 trading days. Forecast return +1.68%, with an 80% empirical band of -4.32% to +6.18%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.69% (no change 3.95%, historical mean 3.73%). Directional accuracy was 63.2% (always up 65.5%). MAE beats both benchmarks.
+Mixed short- and long-term trends. Distance from the 200-day average is -0.13%. Drawdown from the highest close is -5.63%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.37%, with an 80% empirical band of -2.78% to +3.08%. Across 350 non-overlapping out-of-sample forecasts, MAE was 1.86% (no change 1.84%, historical mean 1.81%). Directional accuracy was 54.3% (always up 60.6%). MAE does not beat both benchmarks.
+- 20 trading days. Forecast return +1.67%, with an 80% empirical band of -4.34% to +6.17%. Across 87 non-overlapping out-of-sample forecasts, MAE was 3.69% (no change 3.95%, historical mean 3.73%). Directional accuracy was 63.2% (always up 65.5%). MAE beats both benchmarks.
 
 ### Taiwan Weighted Index
 
-Mixed short- and long-term trends. Distance from the 200-day average is -6.29%. Drawdown from the highest close is -20.68%. K is above D. The MACD histogram is positive.
-- 5 trading days. Forecast return +1.01%, with an 80% empirical band of -2.38% to +4.36%. Across 338 non-overlapping out-of-sample forecasts, MAE was 2.25% (no change 2.28%, historical mean 2.25%). Directional accuracy was 58.0% (always up 60.1%). MAE beats both benchmarks.
-- 20 trading days. Forecast return +5.77%, with an 80% empirical band of -1.19% to +13.15%. Across 84 non-overlapping out-of-sample forecasts, MAE was 4.40% (no change 4.56%, historical mean 4.33%). Directional accuracy was 64.3% (always up 65.5%). MAE does not beat both benchmarks.
+Below both moving averages. Distance from the 200-day average is -11.71%. Drawdown from the highest close is -25.19%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +1.23%, with an 80% empirical band of -2.17% to +4.58%. Across 338 non-overlapping out-of-sample forecasts, MAE was 2.25% (no change 2.28%, historical mean 2.25%). Directional accuracy was 58.0% (always up 60.1%). MAE beats both benchmarks.
+- 20 trading days. Forecast return +4.99%, with an 80% empirical band of -1.92% to +12.32%. Across 84 non-overlapping out-of-sample forecasts, MAE was 4.40% (no change 4.56%, historical mean 4.33%). Directional accuracy was 64.3% (always up 65.5%). MAE does not beat both benchmarks.
 
 ### Nasdaq Composite
 
-Mixed short- and long-term trends. Distance from the 200-day average is -1.06%. Drawdown from the highest close is -9.36%. K is above D. The MACD histogram is positive.
-- 5 trading days. Forecast return +0.39%, with an 80% empirical band of -3.82% to +3.58%. Across 350 non-overlapping out-of-sample forecasts, MAE was 2.37% (no change 2.37%, historical mean 2.34%). Directional accuracy was 56.0% (always up 57.7%). MAE does not beat both benchmarks.
-- 20 trading days. Forecast return +2.36%, with an 80% empirical band of -7.05% to +8.20%. Across 87 non-overlapping out-of-sample forecasts, MAE was 5.09% (no change 5.24%, historical mean 5.02%). Directional accuracy was 60.9% (always up 62.1%). MAE does not beat both benchmarks.
+Mixed short- and long-term trends. Distance from the 200-day average is -1.10%. Drawdown from the highest close is -9.31%. K is above D. The MACD histogram is positive.
+- 5 trading days. Forecast return +0.29%, with an 80% empirical band of -3.90% to +3.48%. Across 350 non-overlapping out-of-sample forecasts, MAE was 2.37% (no change 2.37%, historical mean 2.34%). Directional accuracy was 56.0% (always up 57.7%). MAE does not beat both benchmarks.
+- 20 trading days. Forecast return +1.94%, with an 80% empirical band of -7.44% to +7.76%. Across 87 non-overlapping out-of-sample forecasts, MAE was 5.09% (no change 5.24%, historical mean 5.02%). Directional accuracy was 60.9% (always up 62.1%). MAE does not beat both benchmarks.
 
 ## Rates, VIX and exchange rates
 
@@ -118,10 +118,10 @@ A fixed snapshot of Leo-CZ/fed-rates-dashboard supplies historical rates. FRED p
 
 The model assumes observations become available at 00:00 UTC two calendar days later. Each local close uses the latest available observation up to ten days old. Actual release times can vary. The analysis uses revised history and cannot reconstruct all data available at the time.
 
-- rates as of 2026-12-21 (percent per year; differences in percentage points). The latest value may postdate the model cutoff. See the JSON for dates used.
-- vix as of 2026-12-22 (VIX index points (30-day implied volatility, annualized %)). The latest value may postdate the model cutoff. See the JSON for dates used.
-- usdcad as of 2026-12-22 (CAD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
-- usdtwd as of 2026-12-22 (TWD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
+- rates as of 2026-12-22 (percent per year; differences in percentage points). The latest value may postdate the model cutoff. See the JSON for dates used.
+- vix as of 2026-12-23 (VIX index points (30-day implied volatility, annualized %)). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdcad as of 2026-12-23 (CAD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
+- usdtwd as of 2026-12-23 (TWD per 1 USD; positive return = USD appreciation). The latest value may postdate the model cutoff. See the JSON for dates used.
 
 [Historical rates](https://github.com/Leo-CZ/fed-rates-dashboard) · [FRED](https://fred.stlouisfed.org/) · [US Treasury](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed) · [Cboe VIX history](https://www.cboe.com/tradable_products/vix/vix_historical_data) · [ALFRED data vintages](https://alfred.stlouisfed.org/docs/alfred_capturing_data.pdf)
 
@@ -272,13 +272,13 @@ The model uses information available at the forecast date for [time series valid
 
 ## Principal component analysis
 
-Standardized daily log returns cover 756 shared dates from 2023-09-11 to 2026-12-21. PC1, PC2 and PC3 respectively explain 58.9% / 32.2% / 8.9% of the variance.
+Standardized daily log returns cover 756 shared dates from 2023-09-13 to 2026-12-23. PC1, PC2 and PC3 respectively explain 58.9% / 32.3% / 8.9% of the variance.
 
 | Component | Canada | US | Taiwan |
 |---|---:|---:|---:|
-| PC1 | +0.688 | +0.695 | +0.209 |
-| PC2 | -0.184 | -0.111 | +0.977 |
-| PC3 | -0.702 | +0.710 | -0.052 |
+| PC1 | +0.688 | +0.696 | +0.205 |
+| PC2 | -0.183 | -0.107 | +0.977 |
+| PC3 | -0.702 | +0.710 | -0.054 |
 
 Component weights measure relationships between returns. They do not represent stock holdings or imply causation. Taiwan closes before North America, so same-day returns reflect different information. The forecasting models exclude cross-market PCA.
 
