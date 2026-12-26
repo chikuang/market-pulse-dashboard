@@ -1,6 +1,6 @@
 # Market Pulse research report
 
-Generated 2026-12-25T12:19:17.639449+00:00 UTC
+Generated 2026-12-26T11:45:10.894113+00:00 UTC
 
 Each index uses its latest available completed session. Dates may differ. Returns exclude dividends and currency conversion.
 
